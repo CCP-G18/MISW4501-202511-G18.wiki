@@ -16,6 +16,6 @@
 * El sistema debe garantizar la confidencialidad de la información sensible tanto de los clientes como de los proveedores
 ## Restricciones de tecnología
 * El desarrollo del sistema debe hacerse con la capa gratuita de cada herramienta; ya que, el presupuesto es limitado hasta recaudar el dinero proveniente de la inversión de riesgo.
-* Para la detección de fraudes, las operaciones sospechosas (por ejemplo, productos retirados sin autorización) deben ser detectadas en menos de 2 segundos y deben estar protegidas contra manipulaciones no autorizadas.
+* Para la detección de fraudes, las operaciones sospechosas deben ser detectadas en menos de 2 segundos y deben estar protegidas contra manipulaciones no autorizadas.
 * La solución debe ser capaz de integrarse con sistemas externos, incluyendo los proveedores de pagos móviles para tenderos y las plataformas bancarias para habilitar pagos por transferencia bancaria.
 * La infraestructura debe asegurar una disponibilidad del 99.9% del tiempo, ya que la aplicación será utilizada 7x24x365 por la fuerza de ventas, los proveedores de productos y los clientes.
