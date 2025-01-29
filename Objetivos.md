@@ -2,3 +2,11 @@
 * Crecimiento del 3% anual por los siguientes 4 años
 * Reducir los costos de USD$800.000 en un 10% en los siguientes dos años
 * Reducir las pérdidas por perecederos vencidos de USD$450.000 al año en un 60% para el siguiente año
+
+# Restricciones
+## Restricciones de negocio
+* El diseño a realizar debe ser construido por un equipo de máximo 4 personas en 8 semanas
+* El desarrollo del sistema debe ser construido por un equipo de máximo 4 personas en 8 semanas
+## Restricciones de tecnología
+* El desarrollo del sistema debe hacerse con la capa gratuita de cada herramienta; ya que, el presupuesto es limitado hasta recaudar el dinero proveniente de la inversión de riesgo
+* 
