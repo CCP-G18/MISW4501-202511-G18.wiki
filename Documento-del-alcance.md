@@ -1,12 +1,11 @@
-1. Gestión del Proyecto
+**1. Gestión del Proyecto**
+    1.1. Definición del alcance – Establecer los objetivos, límites y entregables del proyecto.
+    1.2. Planificación del proyecto – Crear un cronograma con actividades y recursos.
+    1.3. Gestión de recursos – Asignar personal, herramientas y presupuesto.
+    1.4. Seguimiento y control – Supervisar el avance y corregir desviaciones.
+    1.5. Documentación y reportes – Registrar avances y generar informes de estado.
 
-1.1. Definición del alcance – Establecer los objetivos, límites y entregables del proyecto.
-1.2. Planificación del proyecto – Crear un cronograma con actividades y recursos.
-1.3. Gestión de recursos – Asignar personal, herramientas y presupuesto.
-1.4. Seguimiento y control – Supervisar el avance y corregir desviaciones.
-1.5. Documentación y reportes – Registrar avances y generar informes de estado.
 2. Análisis y Diseño del Sistema
-
 2.1. Requisitos del negocio – Identificar necesidades de CCP y objetivos estratégicos.
 2.2. Requisitos funcionales y no funcionales – Definir qué debe hacer el sistema y con qué calidad.
 2.3. Diseño de arquitectura – Definir la estructura del sistema y sus componentes.
