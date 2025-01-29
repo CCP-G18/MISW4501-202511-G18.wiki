@@ -1,6 +1,6 @@
 * **Documento del alcance**
-  * EDT en formato árbol
-  * EDT en formato tabular
+  * [EDT en formato árbol](https://miro.com/app/board/uXjVLnxYNEs=/)
+  * [EDT en formato tabular]()
 * **Hoja de trabajo**
     * Objetivos
     * Restricciones
