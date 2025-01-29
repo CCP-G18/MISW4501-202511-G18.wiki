@@ -20,7 +20,7 @@
 
     3.1. Desarrollo del Módulo de Proveedores Web
 
-        3.1.1. Registro unificado de fabricantes y productos
+         3.1.1. Registro unificado de fabricantes y productos
 
         3.1.2. Integración con ventas e inventarios
 
