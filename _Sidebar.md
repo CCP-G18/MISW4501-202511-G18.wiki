@@ -5,6 +5,6 @@
     * [Objetivos](Objetivos)
     * Restricciones
     * Requisitos de calidad
-    * [Backlog de arquitectura](https://ghost-automatizaciones.atlassian.net/jira/software/projects/GPF/boards/1/backlog?issueParent=0%2C10037%2C10036%2C10035%2C10048&selectedIssue=GPF-50&atlOrigin=eyJpIjoiM2NmNDBlNjNlMjczNGE5MmI4NWUyNjYwZWU3MDNkMWMiLCJwIjoiaiJ9)
+    * [Backlog de arquitectura](https://ghost-automatizaciones.atlassian.net/jira/software/projects/GPF/boards/1/backlog?issueParent=0%2C10037%2C10036%2C10035%2C10048&selectedIssue=GPF-50&atlOrigin=eyJpIjoiM2NmNDBlNjNlMjczNGE5MmI4NWUyNjYwZWU3MDNkMWMiLCJwIjoiaiJ9){:target="_blank"}
 * **Estrategia de pruebas**
 * **Visión de arquitectura**
