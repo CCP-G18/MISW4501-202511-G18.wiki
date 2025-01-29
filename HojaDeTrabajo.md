@@ -5,7 +5,7 @@
 
 # Restricciones
 ## Restricciones de negocio
-* El sistema debe ser diseñado y desarrollado en un plazo de 16 semanas (8 semanas para arquitectura y 8 semanas para desarrollo de la primera versión).
+* El sistema debe ser diseñado y desarrollado en un plazo de 16 semanas
 * El diseño a realizar debe ser construido por un equipo de máximo 4 personas en 8 semanas
 * El desarrollo del sistema debe ser construido por un equipo de máximo 4 personas en 8 semanas
 * Reducir las pérdidas por productos perecederos en un 60% en el siguiente año
