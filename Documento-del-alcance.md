@@ -4,7 +4,7 @@
 
     1.2. Planificación del proyecto
 
-    1.3. Documentación y reportes – Registrar avances y generar informes de estado.
+    1.3. Documentación y reportes
 
 `2. Análisis y Diseño del Sistema`
 
