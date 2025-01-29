@@ -1,5 +1,5 @@
 1. Gestión del Proyecto
-    1. Definición del alcance – Establecer los objetivos, límites y entregables del proyecto.
+    1.1. Definición del alcance – Establecer los objetivos, límites y entregables del proyecto.
     2. Planificación del proyecto – Crear un cronograma con actividades y recursos.
     3. Gestión de recursos – Asignar personal, herramientas y presupuesto.
     4. Seguimiento y control – Supervisar el avance y corregir desviaciones.
