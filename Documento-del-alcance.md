@@ -1,4 +1,4 @@
-**1. Gestión del Proyecto**
+1. Gestión del Proyecto
     1.1 Definición del alcance – Establecer los objetivos, límites y entregables del proyecto.
     1.2. Planificación del proyecto – Crear un cronograma con actividades y recursos.
     1.3. Gestión de recursos – Asignar personal, herramientas y presupuesto.
