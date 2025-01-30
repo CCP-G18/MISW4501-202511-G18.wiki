@@ -28,6 +28,20 @@ La compañía comercializadora de productos CCP, dedicada a la distribución y v
 
 ## Restricciones de Negocio y Tecnología
 
+### Restricciones de Negocio
+* El diseño de arquitectura debe ser realizado en las primeras 8 semanas del proyecto por un equipo de 4 arquitectos de software. Todo el diseño debe ser entregado el 16 de marzo del 2025
+* El desarrollo de la primera versión del sistema debe ser realizado en las últimas 8 semanas del proyecto por un equipo de 4 desarrolladores. La implementación debe ser entregada el 25 de mayo del 2025
+* El sistema debe cumplir con los requisitos legales y tributarios específicos de cada país donde CCP tiene presencia
+* La inversión depende de la entrega del prototipo al finalizar las 16 semanas del proyecto
+
+### Restricciones de tecnología
+* El prototipo debe ser desarrollado utilizando la capa gratuita de las herramientas seleccionadas o empleando soluciones open source, con el fin de evitar costos adicionales debido al presupuesto limitado al inicio del proyecto
+* El sistema será diseñado siguiendo una arquitectura de microservicios, lo que permitirá una mayor escalabilidad, flexibilidad y facilidad para la gestión de actualizaciones e implementación de nuevas funcionalidades de manera independiente
+* La aplicación utilizará PostgreSQL como sistema de gestión de bases de datos, aprovechando sus características de fiabilidad, rendimiento y escalabilidad para manejar grandes volúmenes de datos de manera eficiente
+* El backend de la aplicación será desarrollado en Python 3.13, utilizando el framework Flask 3.1.0
+* El frontend web será desarrollado utilizando ReactJS, un framework moderno y eficiente para la creación de interfaces de usuario interactivas, asegurando una experiencia fluida y rápida
+* El frontend móvil será desarrollado utilizando Android Studio con Kotlin, proporcionando una experiencia nativa de alto rendimiento en dispositivos Android 
+
 ## Esfuerzo Estimado para Construir la Aplicación
 
 ## Modelo de Contexto
