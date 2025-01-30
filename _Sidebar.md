@@ -1,6 +1,6 @@
 * **Documento del alcance**
   * [EDT en formato árbol](https://miro.com/app/board/uXjVLnxYNEs=/)
-  * [EDT en formato tabular]()
+  * [EDT en formato tabular](https://github.com/jandres0322/MISW4501-202511-G18/wiki/EDT-en-formato-tabular)
 * **Hoja de trabajo**
     * [Objetivos](HojaDeTrabajo#Objetivos)
     * [Restricciones](HojaDeTrabajo#Restricciones)
