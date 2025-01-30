@@ -7,6 +7,7 @@
 ## Restricciones de negocio
 * El sistema debe entrar a operar el 18 de mayo del 2025
 * El sistema debe manejar diferentes monedas y cumplir con los requisitos legales y tributarios específicos de cada país donde CCP tiene presencia
+* El presupuesto de implementación del sistema es de $0.0 mientras se hace el recaudo de dinero proveniente de la inversión de riesgo
 ## Restricciones de tecnología
 * El desarrollo del sistema debe hacerse con la capa gratuita de cada herramienta; ya que, el presupuesto es limitado hasta recaudar el dinero proveniente de la inversión de riesgo.
 * El diseño a implementar debe ser construido por un equipo de 4 personas en 8 semanas
