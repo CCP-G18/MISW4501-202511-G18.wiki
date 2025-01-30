@@ -12,3 +12,5 @@
 * El desarrollo del sistema debe hacerse con la capa gratuita de cada herramienta; ya que, el presupuesto es limitado hasta recaudar el dinero proveniente de la inversión de riesgo.
 * El diseño a implementar debe ser construido por un equipo de 4 personas en 8 semanas
 * El desarrollo del sistema debe ser construido por un equipo de 4 personas en 8 semanas
+
+# Requisitos de calidad
