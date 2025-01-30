@@ -38,7 +38,7 @@ La compañía comercializadora de productos CCP, dedicada a la distribución y v
 * El prototipo debe ser desarrollado utilizando la capa gratuita de las herramientas seleccionadas o empleando soluciones open source, con el fin de evitar costos adicionales debido al presupuesto limitado al inicio del proyecto
 * La tecnología para implementar el producto, así como para su despliegue es decisión del equipo de trabajo
 
-
+--Sugerencias--
 
 * El sistema será diseñado siguiendo una arquitectura de microservicios, lo que permitirá una mayor escalabilidad, flexibilidad y facilidad para la gestión de actualizaciones e implementación de nuevas funcionalidades de manera independiente
 * La aplicación utilizará PostgreSQL como sistema de gestión de bases de datos, aprovechando sus características de fiabilidad, rendimiento y escalabilidad para manejar grandes volúmenes de datos de manera eficiente
