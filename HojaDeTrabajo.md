@@ -15,7 +15,8 @@
 
 # Requisitos de calidad
 * ## Latencia
-* * El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
+* > El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
+
 
 * ## Modificabilidad
-* * El sistema debe permitir modificar el algoritmo de optimización de compras en menos de 30 horas / hombre.
+* > El sistema debe permitir modificar el algoritmo de optimización de compras en menos de 30 horas / hombre.
