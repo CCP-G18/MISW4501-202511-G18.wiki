@@ -19,3 +19,8 @@
 * * El sistema debe permitir que el módulo de compras se integre con el módulo de ventas e inventarios, y la información de esos sistemas debe poderse importar en menos de 2 segundos.
 * * El sistema debe calcular la optimización de compras en menos de 4 segundos.
 * * El sistema debe calcular el tiempo de entrega y notificar en menos de 2 segundos al vendedor la fecha de entrega de los productos.
+
+* ## Modificabilidad
+* * El sistema debe permitir modificar el algoritmo de optimización de compras en menos de 30 horas / hombre.
+* * El sistema debe permitir modificar o reconfigurar las reglas tributarias y legales de un producto en un país en menos de 10 horas/hombre.
+* * El sistema debe permitir crear un nuevo reporte de informes de ventas, por vendedor, por producto y por zonas geográficas, entre otros en menos de 1 hora/hombre.
