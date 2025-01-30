@@ -17,14 +17,14 @@ La compañía comercializadora de productos CCP, dedicada a la distribución y v
 
 ## Identificación de Riesgos
 ### Riesgos Técnicos:
-    * Fallos en la disponibilidad del sistema afectarían las operaciones diarias
-    * Desafíos en el rendimiento al procesar grandes volúmenes de datos en tiempo real
-    * Riesgos de seguridad e integridad de los datos, incluyendo accesos no autorizados y pérdida de información crítica
+* Fallos en la disponibilidad del sistema afectarían las operaciones diarias
+* Desafíos en el rendimiento al procesar grandes volúmenes de datos en tiempo real
+* Riesgos de seguridad e integridad de los datos, incluyendo accesos no autorizados y pérdida de información crítica
 ### Riesgos de Negocio:
-    * Resistencia al cambio por parte de la fuerza de venta y empleados
-    * El incumplimiento del plazo de entrega de 16 semanas para el prototipo podría generar desconfianza entre los inversionistas y afectar la percepción del proyecto
-    * Dependencia en la inversión externa para continuar el desarrollo
-    * Fallo en la implementación de herramientas digitales integradas
+* Resistencia al cambio por parte de la fuerza de venta y empleados
+* El incumplimiento del plazo de entrega de 16 semanas para el prototipo podría generar desconfianza entre los inversionistas y afectar la percepción del proyecto
+* Dependencia en la inversión externa para continuar el desarrollo
+* Fallo en la implementación de herramientas digitales integradas
 
 ## Restricciones de Negocio y Tecnología
 
