@@ -14,3 +14,8 @@
 * El desarrollo del sistema debe ser construido por un equipo de 4 personas en 8 semanas
 
 # Requisitos de calidad
+* Latencia
+* * El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
+* * El sistema debe permitir que el módulo de compras se integre con el módulo de ventas e inventarios, y la información de esos sistemas debe poderse importar en menos de 2 segundos.
+* * El sistema debe calcular la optimización de compras en menos de 4 segundos.
+* * El sistema debe calcular el tiempo de entrega y notificar en menos de 2 segundos al vendedor la fecha de entrega de los productos.
