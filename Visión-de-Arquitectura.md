@@ -41,6 +41,7 @@ La compañía comercializadora de productos CCP, dedicada a la distribución y v
 * El backend de la aplicación será desarrollado en Python 3.13, utilizando el framework Flask 3.1.0
 * El frontend web será desarrollado utilizando ReactJS, un framework moderno y eficiente para la creación de interfaces de usuario interactivas, asegurando una experiencia fluida y rápida
 * El frontend móvil será desarrollado utilizando Android Studio con Kotlin, proporcionando una experiencia nativa de alto rendimiento en dispositivos Android 
+* La aplicación será desplegada en Google Cloud Platform (GCP), aprovechando sus servicios escalables y seguros. El proceso de despliegue se automatizará mediante CI/CD, utilizando herramientas como GitHub Actions para integración continua, Docker para contenedores y Kubernetes para orquestación, lo que permitirá entregas rápidas, seguras y sin interrupciones
 
 ## Esfuerzo Estimado para Construir la Aplicación
 
