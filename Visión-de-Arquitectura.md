@@ -49,6 +49,19 @@ La compañía comercializadora de productos CCP, dedicada a la distribución y v
 
 ## Esfuerzo Estimado para Construir la Aplicación
 
+### Fase de Arquitectura (8 semanas):
+* Análisis de requisitos
+* Diseño de arquitectura
+* Diseño de base de datos
+* Diseño de Interfaz de Usuario (UI) y Experiencia de Usuario (UX)
+* Pruebas de diseño
+* Revisión y ajustes del diseño
+
+### Fase de Desarrollo (8 semanas):
+* Desarrollo de la aplicación web y móvil.
+* Pruebas unitarias, de integración, de seguridad, de rendimiento y de aceptación por parte del usuario.
+* Preparación de la infraestructura y el despliegue, y presentación del prototipo final.
+
 ## Modelo de Contexto
 
 ## Modelo de Dominio
