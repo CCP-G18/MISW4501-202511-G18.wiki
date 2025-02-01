@@ -21,24 +21,23 @@
 
 # Requisitos de calidad
   ## Latencia
-  > 1. El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
-  > 2. EL cálculo del tiempo de entrega y la notificación al vendedor deben completarse en menos de 2 segundos.
-  > 3. El registro de un tendero en la aplicación móvil debe completarse en menos de 1 segundo.
-  > 4. La consulta del estado de los pedidos por parte de los tenderos debe respondere en menos de 1 segundo.
+  1. El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
+  2. EL cálculo del tiempo de entrega y la notificación al vendedor deben completarse en menos de 2 segundos.
+  3. El registro de un tendero en la aplicación móvil debe completarse en menos de 1 segundo.
+  4. La consulta del estado de los pedidos por parte de los tenderos debe respondere en menos de 1 segundo.
 
   ## Modificabilidad
-  > 1. El sistema debe permitir modificar el algoritmo de optimización de compras en menos de 30 horas / hombre.
-  > 2. El cálculo de rutas de entrega debe poder modificarse en menos de 20 horas / hombre.
+  1. El sistema debe permitir modificar el algoritmo de optimización de compras en menos de 30 horas / hombre.
+  2. El cálculo de rutas de entrega debe poder modificarse en menos de 20 horas / hombre.
 
   ## Seguridad
-  > 1. El sistema debe detectar y bloquear transacciones sospechosas en menos de 2 segundos.
-  > 2. El acceso a los módulos críticos de ventas e inventarios debe ser controlado por roles y autenticación con JWT.
-  > 3. Toda información financiera y transaccional debe ser cifrada con AES-256.
+  1. El sistema debe detectar y bloquear transacciones sospechosas en menos de 2 segundos.
 
   ## Escalabilidad
-  > 1. El sistema debe garantizar el algoritmo de recomendación de ubicación de productos en una tienda pueda procesar 20 solicitudes por minuto, con la capacidad de manejar hasta 100 solicitudos por minuto en picos de demanda hasta una hora sin afectar el rendimiento del sistema.
-  > 2. El módulo de ventas debe procesar 100 pedidos por minuto en operación normal.
-  > 3. El módulo de ventas debe soportar hasta 400 pedidos por minuto durante periodos de una hora sin afectar el rendimiento.
+  1. El sistema debe garantizar el algoritmo de recomendación de ubicación de productos en una tienda pueda procesar 20 solicitudes por minuto, con la capacidad de manejar hasta 100 solicitudos por minuto en picos de demanda hasta una hora sin afectar el rendimiento del sistema.
+  2. El módulo de ventas debe procesar 100 pedidos por minuto en operación normal.
+  3. El módulo de ventas debe soportar hasta 400 pedidos por minuto durante periodos de una hora sin afectar el rendimiento.
 
   ## Disponibilidad
-  > 1. La aplicación móvil y el módulo de ventas deben estar disponibles 24/7/365
+  1. La aplicación móvil y el módulo de ventas deben estar disponibles 24/7/365
+  2. El módulo de fabricantes deben estar disponibles 24/7/365
