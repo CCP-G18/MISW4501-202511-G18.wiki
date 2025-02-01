@@ -26,8 +26,8 @@
 
       1.4.1. Recurso Humano
 
-      1.4.2. Infraestructura Tecnologica
-`
+      1.4.2. Infraestructura Tecnologica`
+
 
 `2. Arquitectura y Diseño del Sistema`
 
