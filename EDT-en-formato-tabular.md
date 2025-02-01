@@ -63,9 +63,11 @@
 
       2.5.1. Diseño de la experimentación / hipótesis de arquitectura
 
-      2.5.2. Informe experimentación  de hipótesis de diseño
+      2.5.2. Informe experimentación de hipótesis de diseño
 
     2.6. Revisión y ajustes del diseño
+
+    2.7. Plan de pruebas
 
 
 `3. Desarrollo de la Aplicación Web y Móvil`
