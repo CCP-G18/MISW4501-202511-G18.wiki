@@ -4,7 +4,6 @@
 * Reducir las pérdidas por perecederos vencidos de USD$450.000 al año en un 60% para el siguiente año
 * Reducir costos operativos en un 10% en dos años.
 * Reducir en un 60% las pérdidas por productos perecederos en un año.
-* Incrementar la participación de CCP en el mercado en un 3% anual durante los proximos 4 meses.
 * Reducir en un 25% el tiempo de gestión de inventarios en bodegas en un año.
 * Reducir en un 40% los tiempos de espera para la confirmación de pedidos en un año.
 
