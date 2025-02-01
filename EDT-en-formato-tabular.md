@@ -1,4 +1,4 @@
-### CCP - Sistema de apoyo a las áreas de Compras, Ventas y Logística
+### EDT - ESTRUCTURA DE DESGLOSE DE TRABAJO | CCP
 
 `1. Gerencia del proyecto`
 
@@ -22,11 +22,11 @@
 
       1.3.3. Acta de cierre del proyecto
 
-    1.4. Documentación y reportes
+    1.4. Estimación de Recursos
 
       1.4.1. Recurso Humano
 
-      1.4.2. Infraestructura Tecnologica
+      1.4.2. Infraestructura Tecnológica
 
 
 `2. Arquitectura y Diseño del Sistema`
