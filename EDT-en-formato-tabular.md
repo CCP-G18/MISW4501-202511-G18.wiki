@@ -2,7 +2,7 @@
 
 `1. Gerencia del proyecto`
 
-  1.1. Definición del alcance
+    1.1. Definición del alcance
 
     1.2. Planificación del proyecto
 
