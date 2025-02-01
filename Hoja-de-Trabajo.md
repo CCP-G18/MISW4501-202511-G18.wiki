@@ -9,14 +9,20 @@
 
 # Restricciones
 ## Restricciones de negocio
-* El sistema debe entrar a operar el 18 de mayo del 2025.
-* El sistema debe manejar diferentes monedas y cumplir con los requisitos legales y tributarios específicos de cada país donde CCP tiene presencia.
-* El presupuesto de implementación del sistema es de $0.0 mientras se hace el recaudo de dinero proveniente de la inversión de riesgo.
+* El diseño de arquitectura debe ser realizado en las primeras 8 semanas del proyecto por un equipo de 4 arquitectos de software. Todo el diseño debe ser entregado el 16 de marzo del 2025
+* El desarrollo de la primera versión del sistema debe ser realizado en las últimas 8 semanas del proyecto por un equipo de 4 desarrolladores. La implementación debe ser entregada el 25 de mayo del 2025
+* El sistema debe cumplir con los requisitos legales y tributarios específicos de cada país donde CCP tiene presencia
+* La inversión depende de la entrega del prototipo al finalizar las 16 semanas del proyecto
 
 ## Restricciones de tecnología
-* El desarrollo del sistema debe hacerse con la capa gratuita de cada herramienta; ya que, el presupuesto es limitado hasta recaudar el dinero proveniente de la inversión de riesgo.
-* El diseño a implementar debe ser construido por un equipo de 4 personas en 8 semanas
-* El desarrollo del sistema debe ser construido por un equipo de 4 personas en 8 semanas
+* El prototipo debe ser desarrollado utilizando la capa gratuita de las herramientas seleccionadas o empleando soluciones open source, con el fin de evitar costos adicionales debido al presupuesto limitado al inicio del proyecto
+* La tecnología para implementar el producto, así como para su despliegue es decisión del equipo de trabajo
+* El sistema será diseñado siguiendo una arquitectura de microservicios, lo que permitirá una mayor escalabilidad, flexibilidad y facilidad para la gestión de actualizaciones e implementación de nuevas funcionalidades de manera independiente
+* La aplicación utilizará PostgreSQL como sistema de gestión de bases de datos, aprovechando sus características de fiabilidad, rendimiento y escalabilidad para manejar grandes volúmenes de datos de manera eficiente​
+* El backend de la aplicación será desarrollado en Python 3.13, utilizando el framework Flask 3.1.0​
+* El frontend web será desarrollado utilizando ReactJS, un framework moderno y eficiente para la creación de interfaces de usuario interactivas, asegurando una experiencia fluida y rápida​
+* El frontend móvil será desarrollado utilizando Android Studio con Kotlin, proporcionando una experiencia nativa de alto rendimiento en dispositivos Android​
+* La aplicación será desplegada en Google Cloud Platform (GCP), aprovechando sus servicios escalables y seguros. El proceso de despliegue se automatizará mediante CI/CD, utilizando herramientas como GitHub Actions para integración continua, Docker para contenedores y Kubernetes para orquestación, lo que permitirá entregas rápidas, seguras y sin interrupciones
 
 # Requisitos de calidad
   ## Latencia
