@@ -53,4 +53,9 @@
 |----------|----------|----------|----------|----------|----------|
 | Proveedor    | tap en abrir aplicación móvil   | Sistema  | En operación normal | Se carga la información inicial de la aplicación | Se debe poder acceder al sistema 7x24x365 |
 | Proveedor        | tap en abrir aplicación móvil   | Sistema    | Operación en sobrecarga  | Se carga la información inicial de la aplicación | Se debe poder acceder al sistema 7x24x365 |
-Como proveedor, cuando doy click en registrar un fabricante, dado que el sistema está operando normalmente quiero que registre a los fabricantes para tener toda la información de los fabricantes. Esto debe suceder 7x24x365.
+
+## Escalabilidad
+  | Fuente | Estímulo | Artefacto| Ambiente | Respuesta | Medida de la respuesta |
+|----------|----------|----------|----------|----------|----------|
+| Usuario | click en hacer pedido | Sistema  | En operación normal | Se almacena el pedido en la base de datos y se asigna para el proceso de envío | Se debe poder pasar de 100 pedidos por minuto a 400 pedidos por minuto por hasta 1 hora |
+| Usuario | click en hacer pedido | Sistema  | En sobrecarga | Se almacena el pedido en la base de datos y se asigna para el proceso de envío | Se debe poder pasar de 100 pedidos por minuto a 400 pedidos por minuto por hasta 1 hora |
