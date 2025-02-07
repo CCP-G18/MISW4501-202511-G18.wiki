@@ -46,3 +46,11 @@
   ## Disponibilidad
   1. La aplicación móvil y el módulo de ventas deben estar disponibles 24/7/365
   2. El módulo de fabricantes deben estar disponibles 24/7/365
+
+# Escenarios de calidad
+  ## Disponibilidad
+  | Fuente | Estímulo | Artefacto| Ambiente | Respuesta | Medida de la respuesta |
+|----------|----------|----------|----------|----------|----------|
+| Proveedor    | tap en abrir aplicación móvil   | Sistema  | En operación normal | Se carga la información inicial de la aplicación | Se debe poder acceder al sistema 7x24x365 |
+| Row 2    | Data 3   | Data 4   |  | | |
+Como proveedor, cuando doy click en registrar un fabricante, dado que el sistema está operando normalmente quiero que registre a los fabricantes para tener toda la información de los fabricantes. Esto debe suceder 7x24x365.
