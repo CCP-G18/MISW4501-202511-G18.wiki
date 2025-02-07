@@ -59,3 +59,9 @@
 |----------|----------|----------|----------|----------|----------|
 | Usuario | click en hacer pedido | Sistema  | En operación normal | Se almacena el pedido en la base de datos y se asigna para el proceso de envío | Se debe poder pasar de 100 pedidos por minuto a 400 pedidos por minuto por hasta 1 hora |
 | Usuario | click en hacer pedido | Sistema  | En sobrecarga | Se almacena el pedido en la base de datos y se asigna para el proceso de envío | Se debe poder pasar de 100 pedidos por minuto a 400 pedidos por minuto por hasta 1 hora |
+
+## Latencia
+  | Fuente | Estímulo | Artefacto| Ambiente | Respuesta | Medida de la respuesta |
+|----------|----------|----------|----------|----------|----------|
+| Tendero | click en consultar estado del pedido | Sistema  | En operación normal | Se muestra toda la información del pedido | En menos de 1 segundo|
+| Tendero | click en consultar estado del pedido | Sistema  | En sobrecarga | Se muestra toda la información del pedido | En menos de 1 segundo|
