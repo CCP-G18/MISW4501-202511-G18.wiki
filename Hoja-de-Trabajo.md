@@ -52,5 +52,5 @@
   | Fuente | Estímulo | Artefacto| Ambiente | Respuesta | Medida de la respuesta |
 |----------|----------|----------|----------|----------|----------|
 | Proveedor    | tap en abrir aplicación móvil   | Sistema  | En operación normal | Se carga la información inicial de la aplicación | Se debe poder acceder al sistema 7x24x365 |
-| Row 2    | Data 3   | Data 4   |  | | |
+| Proveedor        | tap en abrir aplicación móvil   | Sistema    | Operación en sobrecarga  | Se carga la información inicial de la aplicación | Se debe poder acceder al sistema 7x24x365 |
 Como proveedor, cuando doy click en registrar un fabricante, dado que el sistema está operando normalmente quiero que registre a los fabricantes para tener toda la información de los fabricantes. Esto debe suceder 7x24x365.
