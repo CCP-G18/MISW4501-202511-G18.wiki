@@ -76,6 +76,25 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se genera la recomendación de ubicación sin afectar el rendimiento del sistema. | Procesamiento de **hasta 100 solicitudes por minuto** sin degradar la latencia más allá de **3 segundos**. |
 
+---
+
+| ID   | EC0 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Registra un nuevo pedido en la aplicación móvil. | Módulo de cálculo de entrega y notificación. | Operación normal del sistema. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera el cálculo del tiempo de entrega y se notifica al vendedor. | La operación se completa en **menos de 2 segundos**. |
+
+---
+
+| ID   | EC0 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Registra un nuevo pedido en la aplicación móvil durante un evento de alta demanda (Black Friday, temporada alta). | Módulo de cálculo de entrega y notificación. | Carga máxima del sistema con múltiples solicitudes simultáneas. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera el cálculo del tiempo de entrega y se notifica al vendedor sin afectar la experiencia de usuario. | La operación se completa en **menos de 2 segundos**, incluso bajo carga alta. |
+
+
 
 
 ## Latencia
