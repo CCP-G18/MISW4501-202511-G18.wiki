@@ -6,7 +6,7 @@
     * [Restricciones](Hoja-De-Trabajo#Restricciones)
     * [Requisitos de calidad](Hoja-De-Trabajo#requisitos-de-calidad)
     * [Backlog de arquitectura](https://ghost-automatizaciones.atlassian.net/jira/software/projects/GPF/boards/1/backlog?issueParent=0%2C10037%2C10036%2C10035%2C10048&selectedIssue=GPF-50&atlOrigin=eyJpIjoiM2NmNDBlNjNlMjczNGE5MmI4NWUyNjYwZWU3MDNkMWMiLCJwIjoiaiJ9)
-    * [Escenarios de calidad](Hoja-De-Trabajo#escenarios-de-calidad)
+    * [Escenarios de calidad](Escenarios-de-Calidad)
 * **Visión de Arquitectura**
   * [Visión de Arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
 * **Estrategia de pruebas**
