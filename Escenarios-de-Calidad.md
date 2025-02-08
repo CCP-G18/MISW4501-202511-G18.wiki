@@ -92,3 +92,23 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se muestra toda la información del pedido. | La operación se completa en **menos de 1 segundo**. |
 
+---
+
+## Modificabilidad
+
+| ID   | EC11 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Ingeniero de software | Se solicita una modificación en el algoritmo de cálculo de rutas para mejorar la eficiencia en la distribución. | Algoritmo de cálculo de rutas | Condiciones normales de trabajo y desarrollo. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se implementa y despliega la modificación solicitada en el algoritmo de cálculo de rutas. | La modificación debe completarse en **menos de 20 horas/hombre**. |
+
+---
+
+| ID   | EC12 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Ingeniero de software | Se solicita un ajuste en el algoritmo de cálculo de rutas debido a cambios en la normativa de transporte. | Algoritmo de cálculo de rutas | Condiciones urgentes con alta prioridad en el cambio. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se actualiza el algoritmo de cálculo de rutas con los cambios normativos y se valida su funcionamiento. | La modificación debe completarse en **menos de 20 horas/hombre**. |
+
