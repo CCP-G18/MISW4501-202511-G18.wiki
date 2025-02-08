@@ -16,8 +16,6 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se carga la información inicial de la aplicación. | Se debe poder acceder al sistema **7x24x365**. |
 
----
-
 ## **Escalabilidad**
 
 | ID   | EC03 | Versión | 1 |
@@ -94,7 +92,7 @@
 
 ---
 
-## Modificabilidad
+## Modificabilidad 
 
 | ID   | EC11 | Versión | 1 |
 |------|------|---------|---|
@@ -112,3 +110,45 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se actualiza el algoritmo de cálculo de rutas con los cambios normativos y se valida su funcionamiento. | La modificación debe completarse en **menos de 20 horas/hombre**. |
 
+---
+## Requisito: El módulo de fabricantes debe estar disponible 24/7/365.
+Atributo de calidad: **Disponibilidad**
+
+| ID   | EC13 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Proveedor | Hacer clic en "Registrar fabricante" | Sistema | En operación normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
+
+---
+
+| ID   | EC14 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Proveedor | Hacer clic en "Registrar fabricante" | Sistema | Carga máxima del sistema en picos de alta demanda|
+| **Respuesta** | **Medida de la Respuesta** |
+| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
+
+---
+
+## Requisito: Registro de forma masiva de todos los productos de un fabricante, con la información específica para cada uno de ellos.
+Atributo de calidad: **Latencia**
+
+| ID   | EC15 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Proveedor | Hacer clic en "Registrar fabricante" | Sistema | En operación normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
+
+---
+
+| ID   | EC16 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Proveedor | Hacer clic en "Registrar fabricante" | Sistema | Carga máxima del sistema en picos de alta demanda|
+| **Respuesta** | **Medida de la Respuesta** |
+| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
+
+---
