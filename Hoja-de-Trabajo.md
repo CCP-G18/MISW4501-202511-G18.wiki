@@ -60,6 +60,24 @@
 | Usuario | click en hacer pedido | Sistema  | En operación normal | Se almacena el pedido en la base de datos y se asigna para el proceso de envío | Se debe poder pasar de 100 pedidos por minuto a 400 pedidos por minuto por hasta 1 hora |
 | Usuario | click en hacer pedido | Sistema  | En sobrecarga | Se almacena el pedido en la base de datos y se asigna para el proceso de envío | Se debe poder pasar de 100 pedidos por minuto a 400 pedidos por minuto por hasta 1 hora |
 
+| ID   | EC0 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Consulta la recomendación de ubicación de productos en la tienda del cliente. | Algoritmo de recomendación | Operación normal del sistema. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera una recomendación de ubicación basada en los productos y características de la tienda. | Procesamiento de **20 solicitudes por minuto**, con una latencia **menor a 2 segundos** por solicitud. |
+
+---
+
+| ID   | EC0 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Consulta la recomendación de ubicación de productos en una tienda durante un evento de alta demanda. | Algoritmo de recomendación | Carga máxima del sistema en picos de demanda. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera la recomendación de ubicación sin afectar el rendimiento del sistema. | Procesamiento de **hasta 100 solicitudes por minuto** sin degradar la latencia más allá de **3 segundos**. |
+
+
+
 ## Latencia
   | Fuente | Estímulo | Artefacto| Ambiente | Respuesta | Medida de la respuesta |
 |----------|----------|----------|----------|----------|----------|
