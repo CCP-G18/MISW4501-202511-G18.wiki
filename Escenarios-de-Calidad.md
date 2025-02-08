@@ -1,1 +1,94 @@
-# Escenarios de Calidad
+## **Disponibilidad**
+
+| ID   | EC01 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Proveedor | Tap en abrir aplicación móvil | Sistema | En operación normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se carga la información inicial de la aplicación. | Se debe poder acceder al sistema **7x24x365**. |
+
+---
+
+| ID   | EC02 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Proveedor | Tap en abrir aplicación móvil | Sistema | Operación en sobrecarga |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se carga la información inicial de la aplicación. | Se debe poder acceder al sistema **7x24x365**. |
+
+---
+
+## **Escalabilidad**
+
+| ID   | EC03 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Usuario | Click en hacer pedido | Sistema | En operación normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se almacena el pedido en la base de datos y se asigna para el proceso de envío. | Se debe poder pasar de **100 pedidos por minuto a 400 pedidos por minuto** por hasta **1 hora**. |
+
+---
+
+| ID   | EC04 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Usuario | Click en hacer pedido | Sistema | En sobrecarga |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se almacena el pedido en la base de datos y se asigna para el proceso de envío. | Se debe poder pasar de **100 pedidos por minuto a 400 pedidos por minuto** por hasta **1 hora**. |
+
+---
+
+| ID   | EC05 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Consulta la recomendación de ubicación de productos en la tienda del cliente. | Algoritmo de recomendación | Operación normal del sistema. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera una recomendación de ubicación basada en los productos y características de la tienda. | Procesamiento de **20 solicitudes por minuto**, con una latencia **menor a 2 segundos** por solicitud. |
+
+---
+
+| ID   | EC06 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Consulta la recomendación de ubicación de productos en una tienda durante un evento de alta demanda. | Algoritmo de recomendación | Carga máxima del sistema en picos de demanda. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera la recomendación de ubicación sin afectar el rendimiento del sistema. | Procesamiento de **hasta 100 solicitudes por minuto** sin degradar la latencia más allá de **3 segundos**. |
+
+---
+
+## **Latencia**
+
+| ID   | EC07 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Registra un nuevo pedido en la aplicación móvil. | Módulo de cálculo de entrega y notificación. | Operación normal del sistema. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera el cálculo del tiempo de entrega y se notifica al vendedor. | La operación se completa en **menos de 2 segundos**. |
+
+---
+
+| ID   | EC08 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Vendedor | Registra un nuevo pedido en la aplicación móvil durante un evento de alta demanda (Black Friday, temporada alta). | Módulo de cálculo de entrega y notificación. | Carga máxima del sistema con múltiples solicitudes simultáneas. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se genera el cálculo del tiempo de entrega y se notifica al vendedor sin afectar la experiencia de usuario. | La operación se completa en **menos de 2 segundos**, incluso bajo carga alta. |
+
+---
+
+| ID   | EC09 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Tendero | Click en consultar estado del pedido | Sistema | En operación normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se muestra toda la información del pedido. | La operación se completa en **menos de 1 segundo**. |
+
+---
+
+| ID   | EC10 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Tendero | Click en consultar estado del pedido | Sistema | En sobrecarga |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se muestra toda la información del pedido. | La operación se completa en **menos de 1 segundo**. |
+
