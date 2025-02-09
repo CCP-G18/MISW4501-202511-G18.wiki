@@ -111,7 +111,7 @@
 | Se actualiza el algoritmo de cálculo de rutas con los cambios normativos y se valida su funcionamiento. | La modificación debe completarse en **menos de 20 horas/hombre**. |
 
 ---
-## Requisito: El módulo de fabricantes debe estar disponible 24/7/365.
+## Requisito: El módulo de fabricantes deben estar disponibles 24/7/365
 Atributo de calidad: **Disponibilidad**
 
 | ID   | EC13 | Versión | 1 |
@@ -126,13 +126,13 @@ Atributo de calidad: **Disponibilidad**
 | ID   | EC14 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Proveedor | Hacer clic en "Registrar fabricante" | Sistema | Carga máxima del sistema en picos de alta demanda|
+| Proveedor | Hacer clic en "Registrar fabricante" | Sistema | Carga máxima del sistema en picos de alta demanda |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
 
 ---
 
-## Requisito: Registro de forma masiva de todos los productos de un fabricante, con la información específica para cada uno de ellos.
+## Requisito: El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
 Atributo de calidad: **Latencia**
 
 | ID   | EC15 | Versión | 1 |
@@ -144,11 +144,11 @@ Atributo de calidad: **Latencia**
 
 ---
 
-| ID   | EC16 | Versión | 1 |
+| ID   | EC15 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Proveedor | Hacer clic en "Registrar fabricante" | Sistema | Carga máxima del sistema en picos de alta demanda|
+| Proveedor | Hacer clic en "Registrar productos" después de cargar archivo con datos de los producto | Sistema | En alta disponibilidad |
 | **Respuesta** | **Medida de la Respuesta** |
-| Se registra correctamente el fabricante con toda la información proporcionada | La operación se completa en menos de 2 segundos. |
+| Se registran correctamente todos los productos de manera masiva  | El registro masivo de los productos debe completarse en menos de 3 segundos. |
 
 ---
