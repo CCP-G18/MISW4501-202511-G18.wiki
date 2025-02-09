@@ -130,6 +130,24 @@
 
 ---
 
+| ID   | EC07 | Versión | 1 |  
+|------|------|---------|---|  
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
+| Cliente | Ingreso de datos y solicitud de registro | Aplicación móvil | En operación normal |  
+| **Respuesta** | **Medida de la Respuesta** |  
+| El cliente es registrado exitosamente en el sistema. | El registro debe completarse en **menos de 1 segundo**. |  
+
+---
+
+| ID   | EC10 | Versión | 1 |  
+|------|------|---------|---|  
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
+| Cliente | Intento de registro durante una caída del servidor | Aplicación móvil | Ambiente fallido (servidor no disponible) |  
+| **Respuesta** | **Medida de la Respuesta** |  
+| Se muestra un mensaje de error y se permite reintentar el registro automáticamente cuando el sistema vuelva a estar disponible. | El sistema debe notificar el fallo en **menos de 1 segundo** y gestionar el reintento una vez restaurado el servicio. |
+
+---
+
 ## Modificabilidad 
 
 | ID   | EC11 | Versión | 1 |
