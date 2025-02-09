@@ -76,6 +76,22 @@
 
 ---
 
+| ID   | EC04 | Versión | 1 |  
+|------|------|---------|---|  
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
+| Cliente | Generación de pedidos en la plataforma | Módulo de ventas | En operación normal |  
+| **Respuesta** | **Medida de la Respuesta** |  
+| Los pedidos son procesados correctamente sin retrasos. | El sistema debe procesar **100 pedidos por minuto** en operación normal. | 
+
+---
+
+| ID   | EC05 | Versión | 1 |  
+|------|------|---------|---|  
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
+| Múltiples clientes | Envío simultáneo de 400 pedidos en un minuto | Módulo de ventas | Carga máxima del sistema con múltiples solicitudes simultáneas |  
+| **Respuesta** | **Medida de la Respuesta** |  
+| El sistema procesa los pedidos sin afectar el rendimiento general. | El sistema debe soportar hasta **400 pedidos por minuto** en períodos de una hora. | 
+
 ## **Latencia**
 
 | ID   | EC07 | Versión | 1 |
