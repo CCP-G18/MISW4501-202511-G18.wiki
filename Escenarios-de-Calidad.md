@@ -1,6 +1,6 @@
 ## **Seguridad**
 
-- ### La detección y bloqueo deben ocurrir en **menos de 2 segundos**
+- ### El sistema debe detectar y bloquear transacciones sospechosas en menos de 2 segundos. 
 
 | ID   | EC03 | Versión | 1 |  
 |------|------|---------|---|  
@@ -20,7 +20,7 @@
 
 ## **Disponibilidad**
 
-- ### Se debe poder acceder al sistema **7x24x365**
+- ### La aplicación móvil y el módulo de ventas deben estar disponibles 24/7/365. 
 
 | ID   | EC01 | Versión | 1 |
 |------|------|---------|---|
