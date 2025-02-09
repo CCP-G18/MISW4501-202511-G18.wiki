@@ -77,3 +77,21 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 
 - GitHub Actions
 
+## 6. Tecnologías para Pruebas
+
+### 6.1 Pruebas de Carga y Estrés
+
+- Apache JMeter
+
+### 6.2 Pruebas de Seguridad
+
+- SonarQube
+
+### 6.3 Pruebas de accesibilidad
+
+- Google Lighthouse
+
+### 6.4 Pruebas de Internacionalización y Localización
+
+- i18n
+- Puppeteer
