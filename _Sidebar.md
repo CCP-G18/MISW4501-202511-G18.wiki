@@ -14,4 +14,4 @@
 * **Frameworks y ambientes**
   * [Definición de Frameworks y ambientes](Definición-de-frameworks-y-ambientes)
 * **Historias de usuario**
-  * [Priorización de historias](#)
+  * [Priorización de historias de arquitectura](https://miro.com/app/board/uXjVLh0mgT0=/?share_link_id=345184759338)
