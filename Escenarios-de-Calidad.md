@@ -128,7 +128,7 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se muestra toda la información del pedido. | La operación se completa en **menos de 1 segundo**. |
 
----
+- ### El registro de un tendero en la aplicación móvil debe completarse en menos de 1 segundo. 
 
 | ID   | EC07 | Versión | 1 |  
 |------|------|---------|---|  
