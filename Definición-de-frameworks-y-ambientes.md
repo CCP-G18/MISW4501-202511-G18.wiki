@@ -26,7 +26,7 @@ CCP es una empresa dedicada a la distribución y venta de productos de consumo m
 
 ## 2. Arquitectura General
 
-La solución incluirá una **aplicación web** para la gestión administrativa (compras, ventas, logística) y una **aplicación móvil** para la fuerza de ventas y los clientes (tenderos).Los sistemas deberán ser capaces de integrarse con otras plataformas internas y manejar grandes volúmenes de datos y transacciones.
+La solución incluirá una **aplicación web** para la gestión administrativa (compras, ventas, logística) y una **aplicación móvil** para la fuerza de ventas y los clientes (tenderos). Los sistemas deberán ser capaces de integrarse con otras plataformas internas y manejar grandes volúmenes de datos y transacciones.
 
 ## 3. Tecnologías para la Aplicación Web
 
