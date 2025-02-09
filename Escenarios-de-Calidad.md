@@ -152,3 +152,24 @@ Atributo de calidad: **Latencia**
 | Se registran correctamente todos los productos de manera masiva  | El registro masivo de los productos debe completarse en menos de 3 segundos. |
 
 ---
+
+## Requisito: El sistema debe permitir modificar el algoritmo de optimización de compras en menos de 30 horas / hombre.
+Atributo de calidad: **Modificabilidad**
+
+| ID   | EC17 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Desarrollador | Modifica el algoritmo de optimización de compras | Sistema | En operación normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| La modificación se realiza exitosamente en el sistema, sin errores ni fallos durante el proceso. | La modificación debe completarse en menos de 30 horas/hombre. |
+
+---
+
+| ID   | EC18 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Desarrollador | Modifica el algoritmo de optimización de compras | Sistema | Carga máxima del sistema en picos de alta demanda |
+| **Respuesta** | **Medida de la Respuesta** |
+| La modificación se realiza exitosamente en el sistema, sin errores ni fallos durante el proceso. | La modificación debe completarse en menos de 30 horas/hombre. |
+
+---
