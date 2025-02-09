@@ -25,7 +25,6 @@
 * La aplicación será desplegada en Google Cloud Platform (GCP), aprovechando sus servicios escalables y seguros. El proceso de despliegue se automatizará mediante CI/CD, utilizando herramientas como GitHub Actions para integración continua, Docker para contenedores y Kubernetes para orquestación, lo que permitirá entregas rápidas, seguras y sin interrupciones
 
 # Requisitos de calidad
-[Backlog de Arquitectura](https://ghost-automatizaciones.atlassian.net/jira/software/projects/GPF/boards/1/backlog?issueParent=0%2C10037%2C10036%2C10035%2C10048&selectedIssue=GPF-50&atlOrigin=eyJpIjoiM2NmNDBlNjNlMjczNGE5MmI4NWUyNjYwZWU3MDNkMWMiLCJwIjoiaiJ9)
   ## Latencia
   1. El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
   2. EL cálculo del tiempo de entrega y la notificación al vendedor deben completarse en menos de 2 segundos.
