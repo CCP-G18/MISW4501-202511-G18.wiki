@@ -138,9 +138,9 @@ Atributo de calidad: **Latencia**
 | ID   | EC15 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Proveedor | Hacer clic en "Registrar fabricante" | Sistema | En operación normal |
+| Proveedor | Hacer clic en "Registrar productos" después de cargar archivo con datos de los producto | Sistema | En operación normal |
 | **Respuesta** | **Medida de la Respuesta** |
-| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
+| Se registran correctamente todos los productos de manera masiva  | El registro masivo de los productos debe completarse en menos de 3 segundos. |
 
 ---
 
@@ -149,6 +149,6 @@ Atributo de calidad: **Latencia**
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Proveedor | Hacer clic en "Registrar fabricante" | Sistema | Carga máxima del sistema en picos de alta demanda|
 | **Respuesta** | **Medida de la Respuesta** |
-| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
+| Se registra correctamente el fabricante con toda la información proporcionada | La operación se completa en menos de 2 segundos. |
 
 ---
