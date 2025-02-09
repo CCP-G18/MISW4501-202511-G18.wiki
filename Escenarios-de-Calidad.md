@@ -1,6 +1,6 @@
 ## **Disponibilidad**
 
-### Se debe poder acceder al sistema **7x24x365**
+### * Se debe poder acceder al sistema **7x24x365**
 
 | ID   | EC01 | Versión | 1 |
 |------|------|---------|---|
