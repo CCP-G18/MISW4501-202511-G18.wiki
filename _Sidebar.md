@@ -11,3 +11,5 @@
   * [Visión de Arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
 * **Estrategia de pruebas**
   * [Estrategia de Pruebas CCP](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_parrar12_uniandes_edu_co/ES6LgDJcld9Ntu83uSHl_oUB3tYUhXtUXo_ura2O2_E9TQ?e=gj1z2N)
+* **Frameworks y ambientes**
+  * [Definición de Frameworks y ambientes](Definición-de-frameworks-y-ambientes)
