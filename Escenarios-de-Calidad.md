@@ -144,7 +144,7 @@ Atributo de calidad: **Latencia**
 
 ---
 
-| ID   | EC15 | Versión | 1 |
+| ID   | EC16 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Proveedor | Hacer clic en "Registrar productos" después de cargar el archivo con datos de los producto | Sistema | Carga máxima del sistema en picos de alta demanda |
