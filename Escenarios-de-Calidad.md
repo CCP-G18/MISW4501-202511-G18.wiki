@@ -40,6 +40,8 @@
 
 ## **Escalabilidad**
 
+- ### El módulo de ventas debe soportar hasta 400 pedidos por minuto durante periodos de una hora sin afectar el rendimiento. 
+
 | ID   | EC03 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
@@ -56,7 +58,7 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se almacena el pedido en la base de datos y se asigna para el proceso de envío. | Se debe poder pasar de **100 pedidos por minuto a 400 pedidos por minuto** por hasta **1 hora**. |
 
----
+- ### El sistema debe garantizar que el algoritmo de recomendación de ubicación de productos en una tienda pueda procesar 20 solicitudes por minuto, con la capacidad de manejar hasta 100 solicitudes por minuto en picos de demanda hasta una hora sin afectar el rendimiento del sistema. 
 
 | ID   | EC05 | Versión | 1 |
 |------|------|---------|---|
@@ -94,6 +96,8 @@
 
 ## **Latencia**
 
+- ### El cálculo del tiempo de entrega y la notificación al vendedor deben completarse en menos de 2 segundos. 
+
 | ID   | EC07 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
@@ -110,7 +114,7 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se genera el cálculo del tiempo de entrega y se notifica al vendedor sin afectar la experiencia de usuario. | La operación se completa en **menos de 2 segundos**, incluso bajo carga alta. |
 
----
+- ### La consulta del estado de los pedidos por parte de los tenderos debe responder en menos de 1 segundo. 
 
 | ID   | EC09 | Versión | 1 |
 |------|------|---------|---|
@@ -149,6 +153,8 @@
 ---
 
 ## Modificabilidad 
+
+- ### El cálculo de rutas de entrega debe poder modificarse en menos de 20 horas/hombre. 
 
 | ID   | EC11 | Versión | 1 |
 |------|------|---------|---|
