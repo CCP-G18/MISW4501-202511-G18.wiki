@@ -76,6 +76,8 @@
 
 ---
 
+- ### El módulo de ventas debe procesar 100 pedidos por minuto en operación normal.
+
 | ID   | EC04 | Versión | 1 |  
 |------|------|---------|---|  
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
