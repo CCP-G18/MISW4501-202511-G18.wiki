@@ -3,7 +3,7 @@
 | ID   | EC01 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Proveedor | Tap en abrir aplicación móvil | Sistema | En operación normal |
+| Usuario | Tap en abrir aplicación móvil | Sistema | En operación normal |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se carga la información inicial de la aplicación. | Se debe poder acceder al sistema **7x24x365**. |
 
@@ -12,7 +12,7 @@
 | ID   | EC02 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Proveedor | Tap en abrir aplicación móvil | Sistema | Operación en sobrecarga |
+| Usuario | Tap en abrir aplicación móvil | Sistema | Operación en sobrecarga |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se carga la información inicial de la aplicación. | Se debe poder acceder al sistema **7x24x365**. |
 
