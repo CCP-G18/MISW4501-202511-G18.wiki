@@ -50,48 +50,47 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 
 ### 4.1 Desarrollo
 
-- Kotlin (Android)
-  - Framework para pruebas unitarias: **JUnit**
+  - Kotlin (Android)
+    - Framework para pruebas unitarias: **JUnit**
 
 ### 4.2 Backend Móvil
 
-- Firebase
+  - Firebase
 
 ### 4.3 Frontend Móvil
 
-- Jetpack Compose
-
+  - Jetpack Compose
 
 ## 5. Tecnologías de Infraestructura
 
 ### 5.1 Servidores
 
-- Google Cloud Platform
+  - Google Cloud Platform
   
 ### 5.2 Contenedores y Orquestación
 
-- Docker
-- Kubernetes
+  - Docker
+  - Kubernetes
 
 ### 5.3 DevOps y CI/CD
 
-- GitHub Actions
+  - GitHub Actions
 
 ## 6. Tecnologías para Pruebas
 
 ### 6.1 Pruebas de Carga y Estrés
 
-- Apache JMeter
+  - Apache JMeter
 
 ### 6.2 Pruebas de Seguridad
 
-- SonarQube
+  - SonarQube
 
 ### 6.3 Pruebas de accesibilidad
 
-- Google Lighthouse
+  - Google Lighthouse
 
 ### 6.4 Pruebas de Internacionalización y Localización
 
-- i18n
-- Puppeteer
+  - i18n
+  - Puppeteer
