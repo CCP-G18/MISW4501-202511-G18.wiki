@@ -2,7 +2,7 @@
 
 - ### El sistema debe detectar y bloquear transacciones sospechosas en menos de 2 segundos. 
 
-| ID   | EC03 | Versión | 1 |  
+| ID   | EC01 | Versión | 1 |  
 |------|------|---------|---|  
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
 | Usuario malintencionado | Intento de realizar una transacción con datos inconsistentes | Módulo de seguridad | En operación normal |  
@@ -11,7 +11,7 @@
 
 ---
 
-| ID   | EC04 | Versión | 1 |  
+| ID   | EC02 | Versión | 1 |  
 |------|------|---------|---|  
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
 | Atacante automatizado | Generación de 1000 intentos de transacción sospechosa por minuto | Módulo de seguridad | Carga máxima del sistema con múltiples solicitudes simultáneas |  
@@ -22,7 +22,7 @@
 
 - ### La aplicación móvil y el módulo de ventas deben estar disponibles 24/7/365. 
 
-| ID   | EC01 | Versión | 1 |
+| ID   | EC03 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario | Tap en abrir aplicación móvil | Sistema | En operación normal |
@@ -31,18 +31,36 @@
 
 ---
 
-| ID   | EC02 | Versión | 1 |
+| ID   | EC04 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario | Tap en abrir aplicación móvil | Sistema | Operación en sobrecarga |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se carga la información inicial de la aplicación. | Se debe poder acceder al sistema **7x24x365**. |
 
+- ### El módulo de fabricantes deben estar disponibles 24/7/365
+
+| ID   | EC05 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Director de compras | Hacer clic en "Registrar fabricante" | Sistema | En operación normal |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
+
+---
+
+| ID   | EC06 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Director de compras | Hacer clic en "Registrar fabricante" | Sistema | Carga máxima del sistema en picos de alta demanda |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
+
 ## **Escalabilidad**
 
 - ### El módulo de ventas debe soportar hasta 400 pedidos por minuto durante periodos de una hora sin afectar el rendimiento. 
 
-| ID   | EC03 | Versión | 1 |
+| ID   | EC07 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario | Click en hacer pedido | Sistema | En operación normal |
@@ -51,7 +69,7 @@
 
 ---
 
-| ID   | EC04 | Versión | 1 |
+| ID   | EC08 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Usuario | Click en hacer pedido | Sistema | En sobrecarga |
@@ -60,7 +78,7 @@
 
 - ### El sistema debe garantizar que el algoritmo de recomendación de ubicación de productos en una tienda pueda procesar 20 solicitudes por minuto, con la capacidad de manejar hasta 100 solicitudes por minuto en picos de demanda hasta una hora sin afectar el rendimiento del sistema. 
 
-| ID   | EC05 | Versión | 1 |
+| ID   | EC09 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Vendedor | Consulta la recomendación de ubicación de productos en la tienda del cliente. | Algoritmo de recomendación | Operación normal del sistema. |
@@ -69,7 +87,7 @@
 
 ---
 
-| ID   | EC06 | Versión | 1 |
+| ID   | EC10 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Vendedor | Consulta la recomendación de ubicación de productos en una tienda durante un evento de alta demanda. | Algoritmo de recomendación | Carga máxima del sistema en picos de demanda. |
@@ -78,7 +96,7 @@
 
 - ### El módulo de ventas debe procesar 100 pedidos por minuto en operación normal.
 
-| ID   | EC04 | Versión | 1 |  
+| ID   | EC11 | Versión | 1 |  
 |------|------|---------|---|  
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
 | Cliente | Generación de pedidos en la plataforma | Módulo de ventas | En operación normal |  
@@ -87,7 +105,7 @@
 
 ---
 
-| ID   | EC05 | Versión | 1 |  
+| ID   | EC12 | Versión | 1 |  
 |------|------|---------|---|  
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
 | Múltiples clientes | Envío simultáneo de 400 pedidos en un minuto | Módulo de ventas | Carga máxima del sistema con múltiples solicitudes simultáneas |  
@@ -98,7 +116,7 @@
 
 - ### El cálculo del tiempo de entrega y la notificación al vendedor deben completarse en menos de 2 segundos. 
 
-| ID   | EC07 | Versión | 1 |
+| ID   | EC13 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Vendedor | Registra un nuevo pedido en la aplicación móvil. | Módulo de cálculo de entrega y notificación. | Operación normal del sistema. |
@@ -107,7 +125,7 @@
 
 ---
 
-| ID   | EC08 | Versión | 1 |
+| ID   | EC14 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Vendedor | Registra un nuevo pedido en la aplicación móvil durante un evento de alta demanda (Black Friday, temporada alta). | Módulo de cálculo de entrega y notificación. | Carga máxima del sistema con múltiples solicitudes simultáneas. |
@@ -116,7 +134,7 @@
 
 - ### La consulta del estado de los pedidos por parte de los tenderos debe responder en menos de 1 segundo. 
 
-| ID   | EC09 | Versión | 1 |
+| ID   | EC15 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Tendero | Click en consultar estado del pedido | Sistema | En operación normal |
@@ -125,7 +143,7 @@
 
 ---
 
-| ID   | EC10 | Versión | 1 |
+| ID   | EC16 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Tendero | Click en consultar estado del pedido | Sistema | En sobrecarga |
@@ -134,7 +152,7 @@
 
 - ### El registro de un tendero en la aplicación móvil debe completarse en menos de 1 segundo. 
 
-| ID   | EC07 | Versión | 1 |  
+| ID   | EC17 | Versión | 1 |  
 |------|------|---------|---|  
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
 | Cliente | Ingreso de datos y solicitud de registro | Aplicación móvil | En operación normal |  
@@ -143,61 +161,16 @@
 
 ---
 
-| ID   | EC10 | Versión | 1 |  
+| ID   | EC18 | Versión | 1 |  
 |------|------|---------|---|  
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
 | Cliente | Intento de registro durante una caída del servidor | Aplicación móvil | Ambiente fallido (servidor no disponible) |  
 | **Respuesta** | **Medida de la Respuesta** |  
 | Se muestra un mensaje de error y se permite reintentar el registro automáticamente cuando el sistema vuelva a estar disponible. | El sistema debe notificar el fallo en **menos de 1 segundo** y gestionar el reintento una vez restaurado el servicio. |
 
----
+- ### El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
 
-## Modificabilidad 
-
-- ### El cálculo de rutas de entrega debe poder modificarse en menos de 20 horas/hombre. 
-
-| ID   | EC11 | Versión | 1 |
-|------|------|---------|---|
-| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Desarrollador | Se solicita una modificación en el algoritmo de cálculo de rutas para mejorar la eficiencia en la distribución. | Algoritmo de cálculo de rutas | Condiciones normales de trabajo y desarrollo. |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se implementa y despliega la modificación solicitada en el algoritmo de cálculo de rutas. | La modificación debe completarse en **menos de 20 horas/hombre**. |
-
----
-
-| ID   | EC12 | Versión | 1 |
-|------|------|---------|---|
-| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Desarrollador | Se solicita un ajuste en el algoritmo de cálculo de rutas debido a cambios en la normativa de transporte. | Algoritmo de cálculo de rutas | Condiciones urgentes con alta prioridad en el cambio. |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se actualiza el algoritmo de cálculo de rutas con los cambios normativos y se valida su funcionamiento. | La modificación debe completarse en **menos de 20 horas/hombre**. |
-
----
-## Requisito: El módulo de fabricantes deben estar disponibles 24/7/365
-Atributo de calidad: **Disponibilidad**
-
-| ID   | EC13 | Versión | 1 |
-|------|------|---------|---|
-| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Director de compras | Hacer clic en "Registrar fabricante" | Sistema | En operación normal |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
-
----
-
-| ID   | EC14 | Versión | 1 |
-|------|------|---------|---|
-| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
-| Director de compras | Hacer clic en "Registrar fabricante" | Sistema | Carga máxima del sistema en picos de alta demanda |
-| **Respuesta** | **Medida de la Respuesta** |
-| Se registra correctamente el fabricante con toda la información proporcionada | El sistema debe estar disponible **7x24x365** garantizando el proceso de registro. |
-
----
-
-## Requisito: El sistema debe permitir la carga masiva de información de productos de un fabricante en menos de 3 segundos.
-Atributo de calidad: **Latencia**
-
-| ID   | EC15 | Versión | 1 |
+| ID   | EC19 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Director de compras | Hacer clic en "Registrar productos" después de cargar el archivo con datos de los producto | Sistema | En operación normal |
@@ -206,19 +179,36 @@ Atributo de calidad: **Latencia**
 
 ---
 
-| ID   | EC16 | Versión | 1 |
+| ID   | EC20 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Director de compras | Hacer clic en "Registrar productos" después de cargar el archivo con datos de los producto | Sistema | Carga máxima del sistema en picos de alta demanda |
 | **Respuesta** | **Medida de la Respuesta** |
 | Se registran correctamente todos los productos de manera masiva  | El registro masivo de los productos debe completarse en menos de 3 segundos. |
 
+## Modificabilidad 
+
+- ### El cálculo de rutas de entrega debe poder modificarse en menos de 20 horas/hombre. 
+
+| ID   | EC21 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Desarrollador | Se solicita una modificación en el algoritmo de cálculo de rutas para mejorar la eficiencia en la distribución. | Algoritmo de cálculo de rutas | Condiciones normales de trabajo y desarrollo. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se implementa y despliega la modificación solicitada en el algoritmo de cálculo de rutas. | La modificación debe completarse en **menos de 20 horas/hombre**. |
+
 ---
 
-## Requisito: El sistema debe permitir modificar el algoritmo de optimización de compras en menos de 30 horas / hombre.
-Atributo de calidad: **Modificabilidad**
+| ID   | EC22 | Versión | 1 |
+|------|------|---------|---|
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
+| Desarrollador | Se solicita un ajuste en el algoritmo de cálculo de rutas debido a cambios en la normativa de transporte. | Algoritmo de cálculo de rutas | Condiciones urgentes con alta prioridad en el cambio. |
+| **Respuesta** | **Medida de la Respuesta** |
+| Se actualiza el algoritmo de cálculo de rutas con los cambios normativos y se valida su funcionamiento. | La modificación debe completarse en **menos de 20 horas/hombre**. |
 
-| ID   | EC17 | Versión | 1 |
+- ### El sistema debe permitir modificar el algoritmo de optimización de compras en menos de 30 horas / hombre.
+
+| ID   | EC23 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Desarrollador | Modifica el algoritmo de optimización de compras | Sistema | En operación normal |
@@ -227,7 +217,7 @@ Atributo de calidad: **Modificabilidad**
 
 ---
 
-| ID   | EC18 | Versión | 1 |
+| ID   | EC24 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
 | Desarrollador | Modifica el algoritmo de optimización de compras | Sistema | Carga máxima del sistema en picos de alta demanda |
