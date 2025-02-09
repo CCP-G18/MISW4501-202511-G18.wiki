@@ -74,8 +74,6 @@
 | **Respuesta** | **Medida de la Respuesta** |
 | Se genera la recomendación de ubicación sin afectar el rendimiento del sistema. | Procesamiento de **hasta 100 solicitudes por minuto** sin degradar la latencia más allá de **3 segundos**. |
 
----
-
 - ### El módulo de ventas debe procesar 100 pedidos por minuto en operación normal.
 
 | ID   | EC04 | Versión | 1 |  
