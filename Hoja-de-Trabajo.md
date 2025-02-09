@@ -19,7 +19,7 @@
 * La tecnología para implementar el producto, así como para su despliegue es decisión del equipo de trabajo
 * El sistema será diseñado siguiendo una arquitectura de microservicios, lo que permitirá una mayor escalabilidad, flexibilidad y facilidad para la gestión de actualizaciones e implementación de nuevas funcionalidades de manera independiente
 * La aplicación utilizará PostgreSQL como sistema de gestión de bases de datos, aprovechando sus características de fiabilidad, rendimiento y escalabilidad para manejar grandes volúmenes de datos de manera eficiente​
-* El backend de la aplicación será desarrollado en Python 3.13, utilizando el framework FastApi 0.115.8​
+* El backend de la aplicación será desarrollado en Python 3.13, utilizando el framework FastAPI 0.115.8​
 * El frontend web será desarrollado utilizando ReactJS, un framework moderno y eficiente para la creación de interfaces de usuario interactivas, asegurando una experiencia fluida y rápida​
 * El frontend móvil será desarrollado utilizando Android Studio con Kotlin, proporcionando una experiencia nativa de alto rendimiento en dispositivos Android​
 * La aplicación será desplegada en Google Cloud Platform (GCP), aprovechando sus servicios escalables y seguros. El proceso de despliegue se automatizará mediante CI/CD, utilizando herramientas como GitHub Actions para integración continua, Docker para contenedores y Kubernetes para orquestación, lo que permitirá entregas rápidas, seguras y sin interrupciones
