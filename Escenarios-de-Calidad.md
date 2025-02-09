@@ -1,3 +1,23 @@
+## **Seguridad**
+
+- ### La detección y bloqueo deben ocurrir en **menos de 2 segundos**
+
+| ID   | EC03 | Versión | 1 |  
+|------|------|---------|---|  
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
+| Usuario malintencionado | Intento de realizar una transacción con datos inconsistentes | Módulo de seguridad | En operación normal |  
+| **Respuesta** | **Medida de la Respuesta** |  
+| La transacción es detectada y bloqueada automáticamente. | La detección y bloqueo deben ocurrir en **menos de 2 segundos**. |  
+
+---
+
+| ID   | EC04 | Versión | 1 |  
+|------|------|---------|---|  
+| **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |  
+| Atacante automatizado | Generación de 1000 intentos de transacción sospechosa por minuto | Módulo de seguridad | Carga máxima del sistema con múltiples solicitudes simultáneas |  
+| **Respuesta** | **Medida de la Respuesta** |  
+| El sistema identifica y bloquea los intentos de fraude sin afectar el desempeño general. | La detección y bloqueo deben ocurrir en **menos de 2 segundos** por intento. | 
+
 ## **Disponibilidad**
 
 - ### Se debe poder acceder al sistema **7x24x365**
