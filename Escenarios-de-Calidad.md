@@ -1,5 +1,7 @@
 ## **Disponibilidad**
 
+### Se debe poder acceder al sistema **7x24x365**
+
 | ID   | EC01 | Versión | 1 |
 |------|------|---------|---|
 | **Fuente**  | **Estímulo** | **Artefacto** | **Ambiente** |
