@@ -9,6 +9,7 @@
     * [Escenarios de calidad](Escenarios-de-Calidad)
 * **Visión de Arquitectura**
   * [Visión de Arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
+* [**Velocidad del equipo de trabajo**](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_parrar12_uniandes_edu_co/EaOcssoF8uhNupY047Bvx40BIDFrGPHxsbcptujPQEwSag?e=eaTqcz)
 * **Estrategia de pruebas**
   * [Estrategia de Pruebas CCP](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_parrar12_uniandes_edu_co/ES6LgDJcld9Ntu83uSHl_oUB3tYUhXtUXo_ura2O2_E9TQ?e=gj1z2N)
 * **Frameworks y ambientes**
