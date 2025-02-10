@@ -83,7 +83,7 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 
   - Locust
 
-### 6.3 Pruebas de accesibilidad
+### 6.3 Pruebas de Accesibilidad
 
   - Google Lighthouse
   - Framework Pruebas de Accesibilidad (Integrado en Android Studio)
@@ -103,7 +103,7 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
   - Espresso
   - UI Automator
 
-## 7. Validación de código estático
+## 7. Tecnologías para validación de código estático
 
   - SonarQube
   - Detekt
