@@ -33,7 +33,7 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 ### 3.1 Backend
 
 - Python
-  - Framework: **Flask**
+  - Framework: **FastAPI**
   - Framework para pruebas unitarias: **pytest**
 
 ### 3.2 Frontend
@@ -45,25 +45,16 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 
 - PostgreSQL
 
-
 ## 4. Tecnologías para la Aplicación Móvil
 
 ### 4.1 Desarrollo
 
-  - Kotlin (Android)
+  - Kotlin (Android)(Jetpack Compose)
     - Framework para pruebas unitarias: **JUnit**
-
-### 4.2 Backend Móvil
-
-  - Firebase
-
-### 4.3 Frontend Móvil
-
-  - Jetpack Compose
 
 ## 5. Tecnologías de Infraestructura
 
-### 5.1 Servidores
+### 5.1 Servicios Cloud
 
   - Google Cloud Platform
   
@@ -76,19 +67,25 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 
   - GitHub Actions
 
+### 5.4 Infraestructura como código
+
+  - Terraform
+
 ## 6. Tecnologías para Pruebas
 
 ### 6.1 Pruebas de Carga y Estrés
 
   - Apache JMeter
+  - Postman
 
 ### 6.2 Pruebas de Seguridad
 
-  - SonarQube
+  - Locust
 
 ### 6.3 Pruebas de accesibilidad
 
   - Google Lighthouse
+  - Framework Pruebas de Accesibilidad (Integrado en Android Studio)
 
 ### 6.4 Pruebas de Internacionalización y Localización
 
