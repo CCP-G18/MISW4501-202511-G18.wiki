@@ -66,6 +66,7 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 ### 5.3 DevOps y CI/CD
 
   - GitHub Actions
+  - Google Cloud Platform
 
 ### 5.4 Infraestructura como código
 
