@@ -12,7 +12,7 @@
 * **Capacidad del grupo**
   * [Velocidad del equipo en términos de PH](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_parrar12_uniandes_edu_co/EaOcssoF8uhNupY047Bvx40BIDFrGPHxsbcptujPQEwSag?e=eaTqcz)
 * **Estrategia de pruebas**
-  * [Estrategia de Pruebas CCP](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_parrar12_uniandes_edu_co/ES6LgDJcld9Ntu83uSHl_oUB3tYUhXtUXo_ura2O2_E9TQ?e=gj1z2N)
+  * [Estrategia de Pruebas CCP](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_parrar12_uniandes_edu_co/EYRiiP-gxM9CjcHdHf92aKsBY_s3t6mz1cc_3l7RXOaOvA?e=2BcY1y)
 * **Frameworks y ambientes**
   * [Definición de Frameworks y ambientes](Definición-de-frameworks-y-ambientes)
 * **Historias de usuario**
