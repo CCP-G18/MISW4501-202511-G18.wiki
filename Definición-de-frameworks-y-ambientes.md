@@ -91,3 +91,18 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 
   - i18n
   - Puppeteer
+
+### 6.5 Pruebas Exploratorias
+
+  - Firebase
+
+### 6.6 Pruebas E2E
+
+  - Cypress
+  - Espresso
+  - UI Automator
+
+## 7. Validación de código estático
+
+  - SonarQube
+  - Detekt
