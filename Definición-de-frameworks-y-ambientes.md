@@ -107,3 +107,9 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 
   - SonarQube
   - Detekt
+
+## 8. Ambientes de desarrollo
+
+  - Ambiente local
+  - Ambiente de desarrollo
+  - Ambiente de producción
