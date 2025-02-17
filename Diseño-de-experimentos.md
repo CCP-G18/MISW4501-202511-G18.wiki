@@ -12,6 +12,9 @@
 - La transacción debe ser detectada y bloqueada automáticamente en menos de 2 segundos.
 
 #### Tecnologías asociadas:
+- Implementación del experimento con el lenguaje de programación Python y su framework Flask.
+- Base de datos local gestionada con PostgreSQL.
+- Desarrollo basado en contenedores utilizando Docker para la implementación y gestión.
 - **OWASP ZAP** para la generación de transacciones maliciosas y pruebas de seguridad.
 
 #### Interpretación de resultados:
