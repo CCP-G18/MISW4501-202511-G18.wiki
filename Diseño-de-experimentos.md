@@ -31,6 +31,8 @@
 - Punto de sensibilidad: El componente debe validar la información de entrada, teniendo en cuenta que la mayoría de validaciones se hacen desde el front, y cualquier dato que no concuerde con la validación del front podría considerarse como sospechoso.
 
 #### Historia de arquitectura asociada
+* GPF-71 Detección de operación sospechosa
+ 
 
 #### Nivel de incertidumbre: Media-Alta
 
@@ -70,6 +72,7 @@
 - Punto de sensibilidad: El componente de cálculo de entrega de pedido debe procesar y enviar al componente de notificación todos los pedidos que deben ser notificados
 
 #### Historia de arquitectura asociada
+* GPF-62  Creación de pedidos en línea
 
 #### Nivel de incertidumbre: Media-Alta
 
