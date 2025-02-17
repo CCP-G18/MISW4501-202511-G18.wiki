@@ -3,7 +3,7 @@
 ## 1. **Seguridad**
 
 ### EC01 - Transacción con Datos Inconsistentes
-**Propósito:** Verificar que el sistema pueda detectar y bloquear automáticamente las transacciones con datos inconsistentes, garantizando la seguridad del sistema y la protección de datos sensibles.
+**Propósito:** Asegurar que el sistema sea capaz de detectar y bloquear automáticamente las transacciones con datos inconsistentes, garantizando así tanto la seguridad del sistema como la protección de los datos sensibles. Este proceso de detección y bloqueo se limitará al módulo de registro de pedidos.
 
 #### Estímulo:
 - Intento de realizar una transacción con datos inconsistentes.
