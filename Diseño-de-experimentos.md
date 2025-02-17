@@ -3,69 +3,102 @@
 ## 1. **Seguridad**
 
 ### EC01 - Transacción con Datos Inconsistentes
-**Objetivo:** Verificar que el módulo de seguridad detecte y bloquee automáticamente transacciones con datos inconsistentes en menos de 2 segundos.
+**Propósito:** Verificar que el sistema pueda detectar y bloquear automáticamente las transacciones con datos inconsistentes, garantizando la seguridad del sistema y la protección de datos sensibles.
 
-#### Metodología:
-- Utilizar herramientas de pruebas de seguridad como **OWASP ZAP** o **Burp Suite** para generar transacciones maliciosas con datos inconsistentes.
-- Simular intentos de manipulación en parámetros críticos (e.g., monto de transacción, datos de autenticación).
-- Medir el tiempo de respuesta desde la detección hasta el bloqueo de la transacción.
+#### Estímulo:
+- Intento de realizar una transacción con datos inconsistentes (por ejemplo, monto o información del comprador no válida).
 
-#### Criterios de éxito:
-- Bloqueo automático en menos de 2 segundos sin impacto en la experiencia de usuario.
+#### Respuesta esperada:
+- La transacción debe ser detectada y bloqueada automáticamente en menos de 2 segundos.
 
-#### Frecuencia:
-- Realizar pruebas antes de cada despliegue que incluya cambios en el módulo de seguridad.
+#### Tecnologías asociadas:
+- **OWASP ZAP** o **Burp Suite** (para la generación de transacciones maliciosas y pruebas de seguridad).
+- **Modificaciones en el módulo de seguridad** (firewall, validación de datos).
+
+#### Interpretación de resultados:
+- Si el sistema bloquea la transacción en menos de 2 segundos, el experimento es exitoso.
+- Si la detección demora más de 2 segundos o no se bloquea la transacción, el sistema debe ser revisado y mejorado en cuanto a su tiempo de respuesta y eficacia de bloqueo.
+
+#### Esfuerzo asociado:
+- **Tiempo estimado:** 2-3 horas para configurar las herramientas de prueba.
+- **Desarrolladores de seguridad:** 1-2 personas para validar los resultados y realizar ajustes.
+- **Frecuencia:** Realizar este tipo de pruebas antes de cada despliegue de seguridad importante.
 
 ---
 
 ### EC02 - Ataque Automatizado con 1000 Intentos por Minuto
-**Objetivo:** Evaluar la capacidad del sistema para identificar y bloquear intentos de fraude a gran escala en menos de 2 segundos por intento sin afectar el rendimiento.
+**Propósito:** Evaluar la capacidad del sistema para manejar ataques automatizados (DDoS o intentos de fraude masivos), manteniendo su rendimiento y protegiendo al sistema contra transacciones fraudulentas.
 
-#### Metodología:
-- Utilizar herramientas de simulación de tráfico como **Gatling** o **JMeter** para generar 1000 solicitudes sospechosas por minuto.
-- Configurar múltiples hilos para simular ataques distribuidos (e.g., ataques de fuerza bruta o DDoS).
-- Medir el tiempo de detección y bloqueo por cada intento.
-- Monitorear el desempeño general del sistema (uso de CPU, memoria y tiempo de respuesta).
+#### Estímulo:
+- Generación de 1000 intentos de transacción sospechosa por minuto de un atacante automatizado.
 
-#### Criterios de éxito:
-- Bloqueo en menos de 2 segundos por intento sin degradación del desempeño.
+#### Respuesta esperada:
+- El sistema debe identificar y bloquear los intentos de fraude en menos de 2 segundos sin afectar el rendimiento general.
 
-#### Frecuencia:
-- Realizar pruebas antes de eventos de alta demanda y despliegues de seguridad.
+#### Tecnologías asociadas:
+- **Gatling**, **JMeter** o **Locust** (para generar múltiples solicitudes simultáneas).
+- **Firewalls de aplicaciones web (WAF)** y **Sistemas de detección de intrusos (IDS/IPS)**.
+- **Algoritmos de detección de fraude** implementados en el módulo de seguridad.
+
+#### Interpretación de resultados:
+- Si el sistema identifica y bloquea los intentos de fraude en menos de 2 segundos por intento y el rendimiento del sistema no se ve afectado, el experimento es exitoso.
+- Si la latencia aumenta o el sistema no logra bloquear los intentos, se debe optimizar el rendimiento de los módulos de seguridad.
+
+#### Esfuerzo asociado:
+- **Tiempo estimado:** 5-8 horas para configurar las herramientas y ejecutar las pruebas.
+- **Desarrolladores de seguridad:** 1-2 personas.
+- **Frecuencia:** Al menos una vez por trimestre o antes de grandes actualizaciones de seguridad.
 
 ---
 
 ## 2. **Latencia**
 
 ### EC13 - Registro de Pedido en Operación Normal
-**Objetivo:** Asegurar que el cálculo de tiempo de entrega y la notificación se completen en menos de 2 segundos en condiciones normales.
+**Propósito:** Asegurar que el módulo de cálculo de entrega y notificación responda en menos de 2 segundos en condiciones normales de operación, garantizando una experiencia de usuario fluida.
 
-#### Metodología:
-- Utilizar herramientas de pruebas de rendimiento como **Postman** o **JMeter** para simular el registro de pedidos.
-- Realizar pruebas con diferentes volúmenes de datos (e.g., 10, 50, y 100 pedidos por minuto).
-- Medir el tiempo total desde el registro del pedido hasta la notificación al vendedor.
+#### Estímulo:
+- Registro de un nuevo pedido en la aplicación móvil.
 
-#### Criterios de éxito:
-- Operación completada en menos de 2 segundos en el 95% de los casos.
+#### Respuesta esperada:
+- El cálculo del tiempo de entrega y la notificación al vendedor deben completarse en menos de 2 segundos.
 
-#### Frecuencia:
-- Realizar pruebas en cada iteración de desarrollo y despliegue.
+#### Tecnologías asociadas:
+- **Postman** o **JMeter** (para la simulación de solicitudes).
+- **Módulo de Cálculo de Entrega** (algoritmo de cálculo de tiempos de entrega).
+- **Sistema de notificación** (para el envío de alertas al vendedor).
+
+#### Interpretación de resultados:
+- Si la operación se completa en menos de 2 segundos en el 95% de los casos, el experimento es exitoso.
+- Si el tiempo de respuesta supera los 2 segundos, se deben investigar cuellos de botella en la infraestructura o la lógica del cálculo.
+
+#### Esfuerzo asociado:
+- **Tiempo estimado:** 2-3 horas para realizar pruebas con diferentes volúmenes de pedidos.
+- **Desarrolladores:** 1 persona para ejecutar las pruebas y revisar el rendimiento.
+- **Frecuencia:** En cada despliegue o iteración de nuevas características.
 
 ---
 
 ### EC14 - Registro de Pedido en Alta Demanda
-**Objetivo:** Validar que el cálculo de tiempo de entrega y la notificación se completen en menos de 2 segundos durante eventos de alta demanda.
+**Propósito:** Validar que el sistema pueda procesar pedidos rápidamente, incluso durante picos de demanda (por ejemplo, Black Friday), sin comprometer la experiencia del usuario.
 
-#### Metodología:
-- Utilizar **Gatling** o **Locust** para simular un evento de alta demanda (e.g., Black Friday) con múltiples solicitudes simultáneas.
-- Escalar el tráfico gradualmente hasta alcanzar la carga máxima esperada.
-- Medir la latencia bajo diferentes niveles de carga (e.g., 500, 1000, y 2000 pedidos por minuto).
-- Evaluar el impacto en la experiencia del usuario (e.g., tiempos de espera y errores).
+#### Estímulo:
+- Registro de un nuevo pedido en la aplicación móvil durante un evento de alta demanda.
 
-#### Criterios de éxito:
-- Operación completada en menos de 2 segundos en el 90% de los casos bajo alta demanda.
+#### Respuesta esperada:
+- El cálculo de tiempo de entrega y la notificación deben completarse en menos de 2 segundos, incluso durante picos de alta demanda.
 
-#### Frecuencia:
-- Realizar pruebas antes de eventos críticos y campañas de marketing.
+#### Tecnologías asociadas:
+- **Gatling** o **Locust** (para generar carga de trabajo masiva).
+- **Balanceo de carga** (para distribuir las solicitudes entre servidores).
+- **Módulo de Cálculo de Entrega** (para procesar las solicitudes rápidamente bajo carga).
+
+#### Interpretación de resultados:
+- Si la operación se completa en menos de 2 segundos en el 90% de las solicitudes, incluso con cargas altas, el experimento es exitoso.
+- Si la latencia se incrementa significativamente durante el pico de carga, se deben revisar el balanceo de carga y la optimización de los algoritmos.
+
+#### Esfuerzo asociado:
+- **Tiempo estimado:** 4-6 horas para configurar el entorno de alta demanda y ejecutar las pruebas.
+- **Desarrolladores:** 2 personas (una para configurar las pruebas de carga, otra para analizar los resultados y optimizar el sistema).
+- **Frecuencia:** Antes de eventos de alta demanda y para realizar validaciones de escalabilidad.
 
 ---
