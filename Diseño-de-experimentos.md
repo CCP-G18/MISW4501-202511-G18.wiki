@@ -27,6 +27,16 @@
 - **Tiempo estimado:** 6 horas para configurar el algoritmo asociado a la prueba.
 - **Desarrolladores:** 4 personas para validar los resultados y realizar ajustes.
 
+#### Hipótesis de diseño
+- Punto de sensibilidad: El componente debe validar la información de entrada, teniendo en cuenta que la mayoría de validaciones se hacen desde el front, y cualquier dato que no concuerde con la validación del front podría considerarse como sospechoso.
+
+#### Historia de arquitectura asociada
+
+#### Nivel de incertidumbre: Media-Alta
+
+#### Tácticas de arquitectura asociadas al experimento
+* Resistencia de ataque - Validar entradas: Validar que la entrada del formulario tenga valores correctos, y no un posible SQL injection, o valores inconsistentes. El pedido hará uso del componente validador para que revise todo esto, y retornara si es valida la entrada o se debe bloquear para evitar la continuidad de la transacción. Con esta táctica validamos la legitimidad de las entradas.
+
 ---
 
 ## 2. **Latencia**
@@ -55,3 +65,13 @@
 #### Esfuerzo asociado:
 - **Tiempo estimado:** 6 horas implementar el experimento y realizar pruebas con diferentes volúmenes de pedidos.
 - **Desarrolladores:** 4 persona para la implementación del experimento, la ejecución de las pruebas y revisar el rendimiento.
+
+#### Hipótesis de diseño
+- Punto de sensibilidad: El componente de cálculo de entrega de pedido debe procesar y enviar al componente de notificación todos los pedidos que deben ser notificados
+
+#### Historia de arquitectura asociada
+
+#### Nivel de incertidumbre: Media-Alta
+
+#### Tácticas de arquitectura asociadas al experimento
+* Control de demanda de recurso - Limitar el evento de respuesta: El componente de cálculo de entrega de pedido colocará en una cola los mensajes que deben ser notificados, de tal forma que el componente de Notificación pueda hacer el envío sin tener un cuello de botella.
