@@ -37,7 +37,7 @@
 #### Nivel de incertidumbre: Media-Alta
 
 #### Tácticas de arquitectura asociadas al experimento
-* Resistencia de ataque - Validar entradas: Validar que la entrada del formulario tenga valores correctos, y no un posible SQL injection, o valores inconsistentes. El pedido hará uso del componente validador para que revise todo esto, y retornara si es valida la entrada o se debe bloquear para evitar la continuidad de la transacción. Con esta táctica validamos la legitimidad de las entradas.
+* **Resistencia de ataque - Validar entradas**: Validar que la entrada del formulario tenga valores correctos, y no un posible SQL injection, o valores inconsistentes. El pedido hará uso del componente validador para que revise todo esto, y retornara si es valida la entrada o se debe bloquear para evitar la continuidad de la transacción. Con esta táctica validamos la legitimidad de las entradas.
 
 ---
 
@@ -77,4 +77,4 @@
 #### Nivel de incertidumbre: Media-Alta
 
 #### Tácticas de arquitectura asociadas al experimento
-* Control de demanda de recurso - Limitar el evento de respuesta: El componente de cálculo de entrega de pedido colocará en una cola los mensajes que deben ser notificados, de tal forma que el componente de Notificación pueda hacer el envío sin tener un cuello de botella.
+* **Control de demanda de recurso - Limitar el evento de respuesta**: El componente de cálculo de entrega de pedido colocará en una cola los mensajes que deben ser notificados, de tal forma que el componente de Notificación pueda hacer el envío sin tener un cuello de botella.
