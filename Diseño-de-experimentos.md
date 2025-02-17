@@ -23,7 +23,7 @@
 - Si la detección demora más de 2 segundos o no se bloquea la transacción, el sistema debe ser revisado y mejorado en cuanto a su tiempo de respuesta y eficacia de bloqueo.
 
 #### Esfuerzo asociado:
-- **Tiempo estimado:** 3-4 horas para configurar el algoritmo asociado a la prueba.
+- **Tiempo estimado:** 6 horas para configurar el algoritmo asociado a la prueba.
 - **Desarrolladores:** 4 personas para validar los resultados y realizar ajustes.
 
 ---
