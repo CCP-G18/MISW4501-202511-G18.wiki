@@ -44,10 +44,12 @@
 - Implementación del experimento con el lenguaje de programación Python y su framework Flask.
 - Base de datos local gestionada con PostgreSQL.
 - Desarrollo basado en contenedores utilizando Docker para la implementación y gestión.
+- Implementación de una cola de mensajería utilizando **Redis**
 
 #### Interpretación de resultados:
 - Si la operación se completa en menos de 2 segundos en el 95% de los casos, el experimento es exitoso.
 - Si el tiempo de respuesta supera los 2 segundos, se deben investigar cuellos de botella en la infraestructura o la lógica del cálculo.
+- Si el tiempo de respuesta excede los 4 segundos, será necesario ajustar la configuración de la cola de mensajería para optimizar su rendimiento en solicitudes asincrónicas.
 
 #### Esfuerzo asociado:
 - **Tiempo estimado:** 6 horas implementar el experimento y realizar pruebas con diferentes volúmenes de pedidos.
