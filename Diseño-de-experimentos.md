@@ -12,17 +12,15 @@
 - La transacción debe ser detectada y bloqueada automáticamente en menos de 2 segundos.
 
 #### Tecnologías asociadas:
-- **OWASP ZAP** o **Burp Suite** (para la generación de transacciones maliciosas y pruebas de seguridad).
-- **Modificaciones en el módulo de seguridad** (firewall, validación de datos).
+- **OWASP ZAP** para la generación de transacciones maliciosas y pruebas de seguridad.
 
 #### Interpretación de resultados:
 - Si el sistema bloquea la transacción en menos de 2 segundos, el experimento es exitoso.
 - Si la detección demora más de 2 segundos o no se bloquea la transacción, el sistema debe ser revisado y mejorado en cuanto a su tiempo de respuesta y eficacia de bloqueo.
 
 #### Esfuerzo asociado:
-- **Tiempo estimado:** 2-3 horas para configurar las herramientas de prueba.
-- **Desarrolladores de seguridad:** 1-2 personas para validar los resultados y realizar ajustes.
-- **Frecuencia:** Realizar este tipo de pruebas antes de cada despliegue de seguridad importante.
+- **Tiempo estimado:** 3-4 horas para configurar las herramientas de prueba.
+- **Desarrolladores:** 4 personas para validar los resultados y realizar ajustes.
 
 ---
 
