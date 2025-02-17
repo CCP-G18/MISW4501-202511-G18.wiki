@@ -15,14 +15,15 @@
 - Implementación del experimento con el lenguaje de programación Python y su framework Flask.
 - Base de datos local gestionada con PostgreSQL.
 - Desarrollo basado en contenedores utilizando Docker para la implementación y gestión.
-- **OWASP ZAP** para la generación de transacciones maliciosas y pruebas de seguridad.
+- **Postman** para el envío de la transacción.
+- Algoritmo enfocado en la detección y bloqueo de transacciones con datos inconsistentes.
 
 #### Interpretación de resultados:
 - Si el sistema bloquea la transacción en menos de 2 segundos, el experimento es exitoso.
 - Si la detección demora más de 2 segundos o no se bloquea la transacción, el sistema debe ser revisado y mejorado en cuanto a su tiempo de respuesta y eficacia de bloqueo.
 
 #### Esfuerzo asociado:
-- **Tiempo estimado:** 3-4 horas para configurar las herramientas de prueba.
+- **Tiempo estimado:** 3-4 horas para configurar el algoritmo asociado a la prueba.
 - **Desarrolladores:** 4 personas para validar los resultados y realizar ajustes.
 
 ---
