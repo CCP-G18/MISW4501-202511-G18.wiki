@@ -6,7 +6,7 @@
 **Propósito:** Verificar que el sistema pueda detectar y bloquear automáticamente las transacciones con datos inconsistentes, garantizando la seguridad del sistema y la protección de datos sensibles.
 
 #### Estímulo:
-- Intento de realizar una transacción con datos inconsistentes (por ejemplo, monto o información del comprador no válida).
+- Intento de realizar una transacción con datos inconsistentes.
 
 #### Respuesta esperada:
 - La transacción debe ser detectada y bloqueada automáticamente en menos de 2 segundos.
