@@ -9,6 +9,7 @@
     * [Escenarios de calidad](Escenarios-de-Calidad)
 * **Visión de Arquitectura**
   * [Visión de Arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
+  * [Visión de arquitectura acotada](https://github.com/jandres0322/MISW4501-202511-G18/wiki/Visi%C3%B3n-de-Arquitectura-Acotada)
 * **Capacidad del grupo**
   * [Velocidad del equipo en términos de PH](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_parrar12_uniandes_edu_co/EaOcssoF8uhNupY047Bvx40BIDFrGPHxsbcptujPQEwSag?e=eaTqcz)
 * **Estrategia de pruebas**
