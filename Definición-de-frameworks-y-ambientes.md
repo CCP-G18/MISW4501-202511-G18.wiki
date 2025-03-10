@@ -33,7 +33,7 @@ La solución incluirá una **aplicación web** para la gestión administrativa (
 ### 3.1 Backend
 
 - Python
-  - Framework: **FastAPI**
+  - Framework: **Flask**
   - Framework para pruebas unitarias: **pytest**
 
 ### 3.2 Frontend
