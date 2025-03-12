@@ -25,4 +25,4 @@
   * [Versión móvil - Clientes](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=0-1&p=f&t=2xURbSASAKI7cqmx-0)
   * [Versión móvil - Fuerza de ventas](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=9-43&p=f&t=2xURbSASAKI7cqmx-0)
 * Lecciones Aprendidas
-  * [Proyecto Final I](https://github.com/jandres0322/MISW4501-202511-G18/wiki/Lecciones-Aprendidas-Proyecto-Final-I)
+  * [Proyecto Final I](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/ETc4qr9rMm5OsMJ9xMIXD88Buz_ZUlFruXa8EY-N-z5DJw?e=dhBErn)
