@@ -24,5 +24,5 @@
   * [Versión Web](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=23-45&p=f&t=2xURbSASAKI7cqmx-0)
   * [Versión móvil - Clientes](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=0-1&p=f&t=2xURbSASAKI7cqmx-0)
   * [Versión móvil - Fuerza de ventas](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=9-43&p=f&t=2xURbSASAKI7cqmx-0)
-* Lecciones aprendidas
-  * [Lecciones Aprendidas - Proyecto Final I](https://github.com/jandres0322/MISW4501-202511-G18/wiki/Lecciones-Aprendidas-Proyecto-Final-I)
+* Lecciones Aprendidas
+  * [Proyecto Final I](https://github.com/jandres0322/MISW4501-202511-G18/wiki/Lecciones-Aprendidas-Proyecto-Final-I)
