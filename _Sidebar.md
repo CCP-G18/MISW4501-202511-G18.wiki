@@ -26,3 +26,5 @@
   * [Versión móvil - Fuerza de ventas](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=9-43&p=f&t=2xURbSASAKI7cqmx-0)
 * Lecciones Aprendidas
   * [Proyecto Final I](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/ETc4qr9rMm5OsMJ9xMIXD88Buz_ZUlFruXa8EY-N-z5DJw?e=dhBErn)
+* Guía de Usuario
+  * [Guía de Usuario](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_parrar12_uniandes_edu_co/EUhlSW17RohGlUuVsaYubBsBH9xoIxEjoBDbJrRilmnnhA?e=roYzwd)
