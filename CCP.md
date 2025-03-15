@@ -1,4 +1,4 @@
-# Proyecto Final I - CCP
+# Proyecto Final I
 *  [Documento visión de arquitectura final]()
 *  [Backlog Producto]()
 *  [Documento de estrategias de pruebas]()
