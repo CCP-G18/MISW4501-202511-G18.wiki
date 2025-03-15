@@ -10,4 +10,4 @@
   * [Prototipo final versión móvil - Clientes](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=0-1&p=f&t=2xURbSASAKI7cqmx-0)
   * [Prototipo final versión móvil - Fuerza de ventas](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=9-43&p=f&t=2xURbSASAKI7cqmx-0)
 * **Resultados Experimentación**
-  * [Documento Análisis de resultados experimentación]()
+  * [Documento Análisis de resultados experimentación](https://github.com/jandres0322/MISW4501-202511-G18/wiki/Dise%C3%B1o-de-experimentos#informe-de-resultados-del-experimento)
