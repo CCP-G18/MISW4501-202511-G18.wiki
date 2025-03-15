@@ -106,6 +106,8 @@ Durante el experimento, se realizaron múltiples pruebas de registro de pedidos,
 Los resultados cumplen con la respuesta esperada y los objetivos del experimento. La implementación de Redis para la mensajería asincrónica demostró ser eficaz para manejar grandes volúmenes de pedidos sin impactar en el rendimiento del sistema.
 
 #### Conclusiones Principales
-- El experimento fue **exitoso**, ya que el sistema logró procesar y notificar todos los pedidos en menos de 2 segundos en el 95% de los casos.
+- El experimento fue **exitoso**, ya que el sistema logró procesar y notificar todos los pedidos en menos de 2 segundos en el 100% de los casos.
 - El uso de Redis para gestionar las notificaciones asincrónicas fue fundamental para evitar cuellos de botella y asegurar una experiencia de usuario fluida.
 - El tiempo de respuesta del sistema fue óptimo y cumplió con los requisitos establecidos para la operación normal.
+![image](https://github.com/user-attachments/assets/a97769b0-af38-4dd3-a835-d77829377345)
+
