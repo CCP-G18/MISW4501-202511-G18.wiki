@@ -109,5 +109,5 @@ Los resultados cumplen con la respuesta esperada y los objetivos del experimento
 - El experimento fue **exitoso**, ya que el sistema logró procesar y notificar todos los pedidos en menos de 2 segundos en el 100% de los casos.
 - El uso de Redis para gestionar las notificaciones asincrónicas fue fundamental para evitar cuellos de botella y asegurar una experiencia de usuario fluida.
 - El tiempo de respuesta del sistema fue óptimo y cumplió con los requisitos establecidos para la operación normal.
-![image](https://github.com/user-attachments/assets/a97769b0-af38-4dd3-a835-d77829377345)
+![image](https://github.com/user-attachments/assets/9b3a3549-49be-4656-a204-1e033c385f9c)
 
