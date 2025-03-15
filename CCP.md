@@ -1,9 +1,13 @@
 # Proyecto Final I
-*  [Documento visión de arquitectura final]()
-*  [Backlog Producto]()
-*  [Documento de estrategias de pruebas]()
-*  [Prototipos de la aplicación web y móvil]()
-> *  [Prototipo Web]()
-> *  [Prototipo Móvil (Clientes)]()
-> *  [Prototipo Móvil (Fuerza de Ventas)]()
-*  [Análisis de resultados experimentación]()
+* **Visión de Arquitectura**
+  * [Documento Visión de Arquitectura final](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
+* **Product Backlog Sprint 1**
+  * [Product Backlog](https://miro.com/app/board/uXjVLh0mgT0=/?share_link_id=345184759338)
+* **Estrategia de pruebas**
+  * [Documento Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_parrar12_uniandes_edu_co/EYRiiP-gxM9CjcHdHf92aKsBY_s3t6mz1cc_3l7RXOaOvA?e=2BcY1y)
+* **Versión final del Prototipo**
+  * [Prototipo final versión Web](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=23-45&p=f&t=2xURbSASAKI7cqmx-0)
+  * [Prototipo final versión móvil - Clientes](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=0-1&p=f&t=2xURbSASAKI7cqmx-0)
+  * [Prototipo final versión móvil - Fuerza de ventas](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=9-43&p=f&t=2xURbSASAKI7cqmx-0)
+* **Resultados Experimentación**
+  * [Documento Análisis de resultados experimentación]()
