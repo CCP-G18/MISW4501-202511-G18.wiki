@@ -98,8 +98,8 @@ Los resultados cumplen con la respuesta esperada y los objetivos del experimento
 ## **Informe de Resultados del Experimento**
 
 Durante el experimento, se realizaron múltiples pruebas de registro de pedidos, con variaciones en el volumen de pedidos. Los resultados fueron los siguientes:
-- **Tiempo de respuesta:** El cálculo del tiempo de entrega y la notificación al vendedor fueron completados en menos de 2 segundos en el 95% de los casos.
-- **Rendimiento del sistema:** La cola de mensajería (Redis) permitió que el sistema gestionara eficientemente el flujo de notificaciones sin generar cuellos de botella.
+- **Tiempo de respuesta:** El cálculo del tiempo de entrega y la notificación al vendedor fueron completados en menos de 2 segundos en el 100% de los casos (30 peticiones en 10 segundos).
+- **Rendimiento del sistema:** La cola de mensajería permitió que el sistema gestionara eficientemente el flujo de notificaciones sin generar cuellos de botella.
 - **Tasa de éxito:** En el 95% de las pruebas, el sistema completó la operación dentro del tiempo esperado (menos de 2 segundos).
 
 #### Evaluación de los Resultados
