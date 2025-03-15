@@ -53,6 +53,7 @@ Los resultados cumplen con la respuesta esperada y los objetivos del experimento
 - El experimento fue **exitoso**, ya que el sistema logró bloquear todas las transacciones con datos inconsistentes en menos de 2 segundos, como se había anticipado en el diseño del experimento.
 - El tiempo de respuesta del sistema fue óptimo y cumplió con los requisitos establecidos.
 - La implementación de la arquitectura, en particular el algoritmo de validación de entradas y las tácticas de seguridad asociadas, demostró ser efectiva en la prevención de transacciones fraudulentas.
+![image](https://github.com/user-attachments/assets/b3447cee-dcdf-4f30-9c40-f3ed7e07fa8d)
 
 ---
 
