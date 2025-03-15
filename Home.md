@@ -2,7 +2,7 @@
 * **Visión de Arquitectura**
   * [Documento Visión de Arquitectura final](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
 * **Product Backlog Sprint 1**
-  * [Product Backlog](https://miro.com/app/board/uXjVLh0mgT0=/?share_link_id=345184759338)
+  * [Product Backlog](https://ghost-automatizaciones.atlassian.net/jira/software/projects/GPF/boards/1/backlog)
 * **Estrategia de pruebas**
   * [Documento Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_parrar12_uniandes_edu_co/EYRiiP-gxM9CjcHdHf92aKsBY_s3t6mz1cc_3l7RXOaOvA?e=2BcY1y)
 * **Versión final del Prototipo**
