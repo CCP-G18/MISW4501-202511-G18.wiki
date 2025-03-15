@@ -1,6 +1,6 @@
 # Proyecto Final I - CCP
 * **Visión de Arquitectura**
-  * [Documento Visión de Arquitectura final](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
+  * [Visión de arquitectura refinada](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
 * **Product Backlog Sprint 1**
   * [Product Backlog](https://ghost-automatizaciones.atlassian.net/jira/software/projects/GPF/boards/1/backlog)
 * **Estrategia de pruebas**
