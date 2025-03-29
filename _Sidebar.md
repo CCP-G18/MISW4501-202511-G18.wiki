@@ -28,3 +28,5 @@
   * [Proyecto Final I](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/ETc4qr9rMm5OsMJ9xMIXD88Buz_ZUlFruXa8EY-N-z5DJw?e=dhBErn)
 * Guía de Usuario
   * [Guía de Usuario](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_parrar12_uniandes_edu_co/EUhlSW17RohGlUuVsaYubBsBH9xoIxEjoBDbJrRilmnnhA?e=roYzwd)
+* Flujo de trabajo y estrategia de versionamiento
+  * [Flujo de trabajo y versionamiento](https://github.com/jandres0322/MISW4501-202511-G18/wiki/Flujo-de-Trabajo-y-Estrategia-de-Versionamiento)
