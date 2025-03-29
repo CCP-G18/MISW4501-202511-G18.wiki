@@ -1,4 +1,7 @@
-El flujo de trabajo se basará en el GitHub Flow, que es una práctica de desarrollo que fomenta la colaboración y la integración continua a través de branches, pull requests (PRs) y revisiones de código. El flujo de trabajo se aplicará en los tres repositorios que componen el proyecto: Backend, Frontend y Mobile.
+El flujo de trabajo se basará en el GitHub Flow, que es una práctica de desarrollo que fomenta la colaboración y la integración continua a través de branches, pull requests (PRs) y revisiones de código. El flujo de trabajo se aplicará en los tres repositorios que componen el proyecto:
+ * [Backend](https://github.com/CCP-G18/MISW4502-ProyectoFinal2-Backend-Web)
+ * [Frontend](https://github.com/CCP-G18/MISW4502-Proyecto-Final2-Frontend-Web)
+ * [Mobile](https://github.com/CCP-G18/MISW4502-ProyectoFinal2-Android-Mobile)
 
 ## 1. Flujo de Trabajo: GitHub Flow
 
