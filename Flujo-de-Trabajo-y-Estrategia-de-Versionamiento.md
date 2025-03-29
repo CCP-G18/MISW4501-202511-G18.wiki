@@ -16,6 +16,8 @@ Cuando un miembro del equipo comienza a trabajar en una nueva tarea o funcionali
 
 La rama debe contener los cambios relacionados solo con la tarea específica.
 
+![image](https://github.com/user-attachments/assets/e92c0a7e-1a9e-4b7f-92ae-f1a134c05370)
+
 ### 1.2 Realizar los cambios y commits
 El desarrollador realiza los cambios necesarios en la rama recién creada. Se deben hacer **commits pequeños y frecuentes**, describiendo claramente los cambios realizados en cada uno.
 
@@ -51,9 +53,11 @@ El proyecto seguirá el **Versionado Semántico (SemVer)** para gestionar las ve
 ### 2.1 Convención de Versionado Semántico (SemVer)
 El versionado será estructurado de la siguiente manera:
 
-- **MAJOR**: Incrementado cuando se introducen cambios incompatibles con versiones anteriores (por ejemplo, cambios en la API, refactorización significativa del código).
+- **MAJOR**: Incrementado cuando se introducen cambios incompatibles con versiones anteriores.
 - **MINOR**: Incrementado cuando se agregan nuevas funcionalidades de manera compatible con versiones anteriores.
 - **PATCH**: Incrementado cuando se corrigen errores sin agregar nuevas funcionalidades.
+
+![image](https://github.com/user-attachments/assets/f38e3b14-6737-4988-9d1a-a84a171cba65)
 
 ### 2.2 Uso de Etiquetas (Tags)
 Las versiones estables serán marcadas con **etiquetas de Git** en la rama **main**. Cada nueva versión de producción recibirá una etiqueta que refleje el número de versión correspondiente. Las etiquetas deben seguir la convención de **SemVer**.
@@ -68,9 +72,9 @@ Las ramas de trabajo deben crearse desde la rama **main** para garantizar que to
 
 Las ramas principales son:
 - **main**: Contiene el código estable y listo para producción. Toda la integración de nuevas funcionalidades y correcciones se realiza directamente en esta rama.
-- **feature/{nombre}**: Ramas específicas para nuevas funcionalidades.
-- **bugfix/{nombre}**: Ramas para la corrección de errores.
-- **hotfix/{nombre}**: Ramas para correcciones urgentes que se deben integrar rápidamente.
+- `feature/{nombre}`: Ramas específicas para nuevas funcionalidades.
+- `bugfix/{nombre}`: Ramas para la corrección de errores.
+- `hotfix/{nombre}`: Ramas para correcciones urgentes que se deben integrar rápidamente.
 
 ### 2.4 Creación de Releases
 Cada vez que se esté listo para lanzar una nueva versión, se creará un **release** en GitHub.
