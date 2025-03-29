@@ -30,3 +30,5 @@
   * [Guía de Usuario](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_parrar12_uniandes_edu_co/EUhlSW17RohGlUuVsaYubBsBH9xoIxEjoBDbJrRilmnnhA?e=roYzwd)
 * Flujo de trabajo y estrategia de versionamiento
   * [Flujo de trabajo y versionamiento](https://github.com/jandres0322/MISW4501-202511-G18/wiki/Flujo-de-Trabajo-y-Estrategia-de-Versionamiento)
+* Ejecución de pruebas
+  * [Inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ja_parrar12_uniandes_edu_co/EYfN7kiiEUJJnFR82h-HEXEBuefgdPbUJTtDQcUfcP5T8g?e=1BLD49)
