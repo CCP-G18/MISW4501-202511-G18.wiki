@@ -1,3 +1,15 @@
+# CCP - Sistema de apoyo a las áreas de Compras, Ventas y Logística
+
+## Integrantes del Equipo de Trabajo: G18
+
+| Nombre | Usuario |
+| ------ | ------- |
+| Juan Diego García   | j.garcia55@uniandes.edu.co |
+| Jeniffer Corredor   | j.corredore@uniandes.edu.co |
+| Brayan Ricardo García | br.garciam1@uniandes.edu.co |
+| Jhon Andrés Parra Rodríguez  | ja.parrar12@uniandes.edu.co |
+
+***
 # Proyecto Final I - CCP
 * **Visión de Arquitectura**
   * [Visión de arquitectura refinada](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_parrar12_uniandes_edu_co/EQXqjUJFu39Pgy3K_7tFsJYBPeGRoNq45C1SjNvBcwTcGw?e=5Cco05)
@@ -11,3 +23,9 @@
   * [Prototipo final versión móvil - Fuerza de ventas](https://www.figma.com/design/fzcS4aDpb8yFoFqVrz0Df0/Proyecto-Final-Mockups?node-id=9-43&p=f&t=2xURbSASAKI7cqmx-0)
 * **Resultados Experimentación**
   * [Análisis de resultados experimentación](https://github.com/jandres0322/MISW4501-202511-G18/wiki/Dise%C3%B1o-de-experimentos#informe-de-resultados-del-experimento)
+
+***
+
+# Proyecto Final II - CCP
+* **Experiencia del Equipo**
+* **Lecciones aprendidas**
