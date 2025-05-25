@@ -27,5 +27,18 @@
 ***
 
 # Proyecto Final II - CCP
-* **Experiencia del Equipo**
-* **Lecciones aprendidas**
+* **Repositorios**
+  * [Backend](https://github.com/CCP-G18/MISW4502-ProyectoFinal2-Backend-Web)
+  * [Frontend](https://github.com/CCP-G18/MISW4502-Proyecto-Final2-Frontend-Web )
+  * [Mobile](https://github.com/CCP-G18/MISW4502-ProyectoFinal2-Android-Mobile)
+
+***
+# Experiencia del equipo y lecciones aprendidas
+
+A lo largo del desarrollo del proyecto CCP, el equipo vivió una experiencia enriquecedora tanto en el aspecto técnico como en el trabajo colaborativo. Enfrentamos desafíos relacionados con la integración entre plataformas, la definición de requerimientos y la gestión de tiempos durante el desarrollo.
+
+Aprendimos la importancia de contar con una planificación clara desde el inicio, así como de mantener una comunicación constante para alinear el trabajo entre los distintos roles del equipo. El enfoque ágil que adoptamos nos permitió adaptarnos rápidamente a los cambios y avanzar de manera iterativa.
+
+El uso de herramientas para la gestión de tareas y control de versiones facilitó la coordinación diaria y el seguimiento del progreso.
+
+Entre las lecciones aprendidas, reconocemos la necesidad de mejorar nuestras estimaciones de esfuerzo y de validar con mayor anticipación ciertas funcionalidades, para evitar retrabajos y optimizar los tiempos de entrega.
