@@ -46,10 +46,20 @@
 ***
 # Experiencia del equipo y lecciones aprendidas
 
-A lo largo del desarrollo del proyecto CCP, el equipo vivió una experiencia enriquecedora tanto en el aspecto técnico como en el trabajo colaborativo. Enfrentamos desafíos relacionados con la integración entre plataformas, la definición de requerimientos y la gestión de tiempos durante el desarrollo.
+El desarrollo de este proyecto representó un valioso proceso de aprendizaje para el equipo, donde enfrentamos diversos desafíos técnicos, organizativos y de coordinación. Sin embargo, gran parte de estos retos pudieron abordarse de forma más estructurada gracias a los conocimientos adquiridos a lo largo de la maestría. 
 
-Aprendimos la importancia de contar con una planificación clara desde el inicio, así como de mantener una comunicación constante para alinear el trabajo entre los distintos roles del equipo. El enfoque ágil que adoptamos nos permitió adaptarnos rápidamente a los cambios y avanzar de manera iterativa.
+Las materias vistas durante la Maestría MISO nos proporcionaron herramientas clave en áreas como gestión de proyectos, diseño de software, arquitectura empresarial, pruebas y desarrollo ágil. Esto permitió aplicar buenas prácticas desde el inicio y tomar decisiones fundamentadas en cada fase del proyecto, lo que hizo el proceso más claro, eficiente y enfocado. 
 
-El uso de herramientas para la gestión de tareas y control de versiones facilitó la coordinación diaria y el seguimiento del progreso.
+Entre las experiencias más significativas, reconocimos la importancia de contar con una planificación detallada que sirviera como guía clara para las etapas de desarrollo, permitiendo ajustar tareas y prioridades conforme avanzaba el proyecto. 
 
-Entre las lecciones aprendidas, reconocemos la necesidad de mejorar nuestras estimaciones de esfuerzo y de validar con mayor anticipación ciertas funcionalidades, para evitar retrabajos y optimizar los tiempos de entrega.
+Además, el trabajo colaborativo se consolidó como un pilar fundamental. La comunicación constante y efectiva entre los integrantes facilitó la resolución rápida de problemas, la integración fluida de los distintos módulos y la alineación continua respecto a los objetivos y expectativas. 
+
+Entre las lecciones clave destacamos: 
+
+* La mejora en la estimación de tiempos y recursos, lo que contribuyó a definir entregas más realistas. 
+
+* El fortalecimiento de la comunicación técnica, tanto para compartir avances como para resolver impedimentos. 
+
+* La adopción y aplicación de un enfoque ágil, que permitió iterar sobre el producto de forma flexible y adaptativa. 
+
+Estas experiencias y aprendizajes sentaron las bases para un trabajo más eficiente y coordinado, lo cual será de gran valor para futuros proyectos similares. 
